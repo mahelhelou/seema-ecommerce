@@ -1,0 +1,54 @@
+<footer class="footer-section spad">
+	<div class="container mx-auto px-4">
+
+		<!-- Newsletter -->
+		<div class="newslatter-form mb-16">
+			<form action="#" novalidate>
+				<input type="email" name="email" placeholder="Your email address" autocomplete="email">
+				<button type="submit">Subscribe to our newsletter</button>
+			</form>
+		</div>
+
+		<!-- Footer widgets -->
+		<div class="footer-widget">
+			<div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+				{% for key, links in footerLinks %}
+				<div class="single-footer-widget">
+					<h4>
+						{% if key == "aboutUs" %}About Us
+						{% elif key == "customerCare" %}Customer Care
+						{% elif key == "services" %}Our Services
+						{% elif key == "information" %}Information
+						{% endif %}
+					</h4>
+					<ul>
+						{% for link in links %}
+						<li><a href="{{ link.href }}">{{ link.label }}</a></li>
+						{% endfor %}
+					</ul>
+				</div>
+				{% endfor %}
+			</div>
+		</div>
+
+	</div>
+
+	<!-- Social bar -->
+	<div class="social-links-warp">
+		<div class="container mx-auto px-4">
+			<div class="social-links text-center">
+				{% for s in social %}
+				<a href="{{ s.href }}" class="{{ s.icon }}" aria-label="{{ s.label }}">
+					<i class="fa fa-{{ s.icon }}" aria-hidden="true"></i>
+					<span>{{ s.label }}</span>
+				</a>
+				{% endfor %}
+			</div>
+		</div>
+	</div>
+
+	<!-- Copyright -->
+	<div class="container mx-auto px-4 text-center py-6">
+		<p class="text-[#535353] text-sm">&copy; {{ site.year }} {{ site.name }}. All rights reserved.</p>
+	</div>
+</footer>

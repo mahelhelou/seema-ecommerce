@@ -1,0 +1,255 @@
+{% extends "../layouts/base.njk" %}
+{% set activePage = "shop" %}
+{% set pageTitle = "Shop" %}
+
+{% block content %}
+
+	<!-- Page Add -->
+	<section class="page-add">
+		<div class="container mx-auto px-4">
+			<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+				<div class="lg:col-span-4">
+					<div class="page-breadcrumb">
+						<h2>Dresses<span>.</span></h2>
+						<a href="./index.html">Home</a>
+						<a href="#">Dresses</a>
+						<a class="active" href="#">Night Dresses</a>
+					</div>
+				</div>
+				<div class="lg:col-span-8">
+					<img src="/assets/images/add.jpg" alt="">
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Categories Page -->
+	<section class="categories-page spad">
+		<div class="container mx-auto px-4">
+
+			<!-- Filter controls -->
+			<div class="categories-filter flex justify-between items-center mb-8 pb-4 border-b border-gray-200">
+				<div class="cf-left">
+					<form action="#">
+						<select class="sort border border-gray-200 px-4 py-2 text-sm text-gray-600 rounded">
+							<option value="">Sort by</option>
+							<option value="">Orders</option>
+							<option value="">Newest</option>
+							<option value="">Price</option>
+						</select>
+					</form>
+				</div>
+				<div class="cf-right flex items-center gap-3 text-sm text-gray-500">
+					<span>20 Products</span>
+					<a href="#" class="px-2 py-1 hover:text-[#1e1e1e]">2</a>
+					<a href="#" class="active px-2 py-1 text-[#1e1e1e] font-bold">4</a>
+					<a href="#" class="px-2 py-1 hover:text-[#1e1e1e]">6</a>
+				</div>
+			</div>
+
+			<!-- Product grid -->
+			<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6">
+				<div class="single-product-item">
+					<figure>
+						<img src="/assets/images/products/img-9.jpg" alt="">
+						<div class="p-status">new</div>
+						<div class="discount-badge">35% OFF</div>
+						<div class="hover-icon">
+							<a href="/assets/images/products/img-9.jpg" class="pop-up">
+								<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+							</a>
+						</div>
+					</figure>
+					<div class="product-text">
+						<h6>Green Dress with details</h6>
+						<div class="price-wrap">
+							<span class="price-sale">$22.90</span>
+							<span class="price-original">$35.00</span>
+						</div>
+					</div>
+					<div class="product-card-actions">
+						<button class="add-to-cart-btn" data-add-to-cart
+					        data-product-id="s1" data-product-price="22.90"
+					        data-product-name="Green Dress with details"
+					        data-product-img="/assets/images/products/img-9.jpg">Add to Cart</button>
+					</div>
+				</div>
+				<div class="single-product-item">
+					<figure>
+						<img src="/assets/images/products/img-10.jpg" alt="">
+						<div class="p-status sale">sale</div>
+						<div class="discount-badge">35% OFF</div>
+						<div class="hover-icon">
+							<a href="/assets/images/products/img-10.jpg" class="pop-up">
+								<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+							</a>
+						</div>
+					</figure>
+					<div class="product-text">
+						<h6>Yellow Maxi Dress</h6>
+						<div class="price-wrap">
+							<span class="price-sale">$25.90</span>
+							<span class="price-original">$39.90</span>
+						</div>
+					</div>
+					<div class="product-card-actions">
+						<button class="add-to-cart-btn" data-add-to-cart
+					        data-product-id="s2" data-product-price="25.90"
+					        data-product-name="Yellow Maxi Dress"
+					        data-product-img="/assets/images/products/img-10.jpg">Add to Cart</button>
+					</div>
+				</div>
+				<div class="single-product-item">
+					<figure>
+						<img src="/assets/images/products/img-11.jpg" alt="">
+						<div class="p-status">new</div>
+						<div class="discount-badge">35% OFF</div>
+						<div class="hover-icon">
+							<a href="/assets/images/products/img-11.jpg" class="pop-up">
+								<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+							</a>
+						</div>
+					</figure>
+					<div class="product-text">
+						<h6>One piece bodysuit</h6>
+						<div class="price-wrap">
+							<span class="price-sale">$19.90</span>
+							<span class="price-original">$30.90</span>
+						</div>
+					</div>
+					<div class="product-card-actions">
+						<button class="add-to-cart-btn" data-add-to-cart
+					        data-product-id="s3" data-product-price="19.90"
+					        data-product-name="One piece bodysuit"
+					        data-product-img="/assets/images/products/img-11.jpg">Add to Cart</button>
+					</div>
+				</div>
+				<div class="single-product-item">
+					<figure>
+						<img src="/assets/images/products/img-12.jpg" alt="">
+						<div class="p-status popular">popular</div>
+						<div class="discount-badge">35% OFF</div>
+						<div class="hover-icon">
+							<a href="/assets/images/products/img-12.jpg" class="pop-up">
+								<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+							</a>
+						</div>
+					</figure>
+					<div class="product-text">
+						<h6>Blue Dress with details</h6>
+						<div class="price-wrap">
+							<span class="price-sale">$35.50</span>
+							<span class="price-original">$54.90</span>
+						</div>
+					</div>
+					<div class="product-card-actions">
+						<button class="add-to-cart-btn" data-add-to-cart
+					        data-product-id="s4" data-product-price="35.50"
+					        data-product-name="Blue Dress with details"
+					        data-product-img="/assets/images/products/img-12.jpg">Add to Cart</button>
+					</div>
+				</div>
+				<div class="single-product-item">
+					<figure>
+						<img src="/assets/images/products/img-13.jpg" alt="">
+						<div class="discount-badge">35% OFF</div>
+						<div class="hover-icon">
+							<a href="/assets/images/products/img-13.jpg" class="pop-up">
+								<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+							</a>
+						</div>
+					</figure>
+					<div class="product-text">
+						<h6>Floral Summer Dress</h6>
+						<div class="price-wrap">
+							<span class="price-sale">$31.00</span>
+							<span class="price-original">$47.90</span>
+						</div>
+					</div>
+					<div class="product-card-actions">
+						<button class="add-to-cart-btn" data-add-to-cart
+					        data-product-id="s5" data-product-price="31.00"
+					        data-product-name="Floral Summer Dress"
+					        data-product-img="/assets/images/products/img-13.jpg">Add to Cart</button>
+					</div>
+				</div>
+				<div class="single-product-item">
+					<figure>
+						<img src="/assets/images/products/img-14.jpg" alt="">
+						<div class="p-status">new</div>
+						<div class="discount-badge">35% OFF</div>
+						<div class="hover-icon">
+							<a href="/assets/images/products/img-14.jpg" class="pop-up">
+								<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+							</a>
+						</div>
+					</figure>
+					<div class="product-text">
+						<h6>Red Evening Dress</h6>
+						<div class="price-wrap">
+							<span class="price-sale">$45.00</span>
+							<span class="price-original">$69.90</span>
+						</div>
+					</div>
+					<div class="product-card-actions">
+						<button class="add-to-cart-btn" data-add-to-cart
+					        data-product-id="s6" data-product-price="45.00"
+					        data-product-name="Red Evening Dress"
+					        data-product-img="/assets/images/products/img-14.jpg">Add to Cart</button>
+					</div>
+				</div>
+				<div class="single-product-item">
+					<figure>
+						<img src="/assets/images/products/img-15.jpg" alt="">
+						<div class="discount-badge">35% OFF</div>
+						<div class="hover-icon">
+							<a href="/assets/images/products/img-15.jpg" class="pop-up">
+								<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+							</a>
+						</div>
+					</figure>
+					<div class="product-text">
+						<h6>White Casual Dress</h6>
+						<div class="price-wrap">
+							<span class="price-sale">$28.00</span>
+							<span class="price-original">$43.00</span>
+						</div>
+					</div>
+					<div class="product-card-actions">
+						<button class="add-to-cart-btn" data-add-to-cart
+					        data-product-id="s7" data-product-price="28.00"
+					        data-product-name="White Casual Dress"
+					        data-product-img="/assets/images/products/img-15.jpg">Add to Cart</button>
+					</div>
+				</div>
+				<div class="single-product-item">
+					<figure>
+						<img src="/assets/images/products/img-1.jpg" alt="">
+						<div class="p-status sale">sale</div>
+						<div class="discount-badge">35% OFF</div>
+						<div class="hover-icon">
+							<a href="/assets/images/products/img-1.jpg" class="pop-up">
+								<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+							</a>
+						</div>
+					</figure>
+					<div class="product-text">
+						<h6>Classic Black Dress</h6>
+						<div class="price-wrap">
+							<span class="price-sale">$39.90</span>
+							<span class="price-original">$61.90</span>
+						</div>
+					</div>
+					<div class="product-card-actions">
+						<button class="add-to-cart-btn" data-add-to-cart
+					        data-product-id="s8" data-product-price="39.90"
+					        data-product-name="Classic Black Dress"
+					        data-product-img="/assets/images/products/img-1.jpg">Add to Cart</button>
+					</div>
+				</div>
+			</div>
+
+		</div>
+	</section>
+
+{% endblock %}

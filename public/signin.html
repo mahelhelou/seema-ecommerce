@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Seema — Your online store">
+    <title>Seema</title>
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+
+    
+
+    
+    <script type="module" crossorigin src="./assets/app_2026_05_25_13_4913.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main_2026_05_25_13_49.css">
+  </head>
+  <body class="antialiased text-gray-900 bg-white">
+
+    
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-black focus:text-white focus:rounded">
+      Skip to main content
+    </a>
+
+    
+<div class="search-model" data-search-overlay>
+	<div class="search-model-inner">
+		<button class="search-close-switch" data-search-close aria-label="Close search">&times;</button>
+		<form class="search-model-form" role="search">
+			<label for="search-input" class="sr-only">Search</label>
+			<input type="search" id="search-input" name="q" placeholder="What are you looking for?" autocomplete="off">
+			<span class="search-model-hint">Press Enter to search &nbsp;&middot;&nbsp; Esc to close</span>
+		</form>
+	</div>
+</div>
+
+
+<div id="preloder">
+	<div class="loader"></div>
+</div>
+<script>
+	document.addEventListener('DOMContentLoaded', function () {
+		var el = document.getElementById('preloder')
+		if (el) {
+			el.style.transition = 'opacity 0.35s'
+			el.style.opacity = '0'
+			setTimeout(function () {
+				el.style.display = 'none'
+			}, 400)
+		}
+	})
+</script>
+
+
+<div class="announcement-bar" data-announcement-bar role="alert">
+	<p class="announcement-text">
+		&#127881; Summer Sale &mdash; <strong>30% off</strong> on all dresses. Use code: <strong>30OFF</strong> &nbsp;&bull;&nbsp; Free shipping on orders over $30
+	</p>
+	<button class="announcement-close" data-announcement-close aria-label="Dismiss announcement">&times;</button>
+</div>
+
+
+<div class="sticky top-0 z-[200] bg-white">
+	<header class="header-section site-header" data-header>
+		<div class="container-fluid px-[45px]">
+			<div class="inner-header flex items-center justify-between py-5">
+				<!-- Left: Logo -->
+				<div class="logo">
+					<a href="./index.html" class="brand-logo-text">Seema</a>
+				</div>
+
+				<!-- Center: Main Menu -->
+				<nav class="main-menu hidden lg:block" aria-label="Main navigation">
+					<ul class="flex items-center gap-10">
+						
+							<li class="relative">
+								<a href="./index.html" class="uppercase font-bold text-sm tracking-wide transition pb-1 text-gray-600 hover:text-black">
+									Home
+								</a>
+							</li>
+						
+							<li class="relative">
+								<a href="./shop.html" class="uppercase font-bold text-sm tracking-wide transition pb-1 text-gray-600 hover:text-black">
+									Shop
+								</a>
+							</li>
+						
+							<li class="relative">
+								<a href="./about.html" class="uppercase font-bold text-sm tracking-wide transition pb-1 text-gray-600 hover:text-black">
+									About
+								</a>
+							</li>
+						
+							<li class="relative">
+								<a href="./contact.html" class="uppercase font-bold text-sm tracking-wide transition pb-1 text-gray-600 hover:text-black">
+									Contact
+								</a>
+							</li>
+						
+					</ul>
+				</nav>
+
+				<!-- Right: User Access & Icons -->
+				<div class="header-right-wrapper flex items-center gap-8">
+					<div class="user-access hidden lg:flex items-center gap-4 text-sm font-bold uppercase text-gray-900">
+						<a href="./register.html" class="hover:text-gray-500 transition">Register</a>
+						<a href="./signin.html" class="in hover:text-gray-500 transition border-l border-gray-300 pl-4">Sign in</a>
+					</div>
+
+					<div class="header-right flex items-center gap-4">
+						<button class="header-icon-btn" data-search-toggle aria-label="Search">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+						</button>
+						<a href="#" class="header-icon-btn hidden sm:block" aria-label="Account">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+						</a>
+						<button class="cart-icon-btn" data-cart-toggle aria-label="Open cart" aria-expanded="false">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+							<span class="cart-badge" data-cart-count>0</span>
+						</button>
+					</div>
+
+					<button data-menu-toggle class="lg:hidden p-1 ml-2" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+						<span class="block w-6 h-0.5 bg-[#1e1e1e] mb-1.5"></span>
+						<span class="block w-6 h-0.5 bg-[#1e1e1e] mb-1.5"></span>
+						<span class="block w-6 h-0.5 bg-[#1e1e1e]"></span>
+					</button>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	
+	<nav id="mobile-nav" data-mobile-nav
+     class="lg:hidden overflow-hidden max-h-0 transition-all duration-300 bg-white border-t border-gray-200 [&.is-open]:max-h-96"
+     aria-label="Mobile navigation">
+		<ul class="px-10 py-4 flex flex-col gap-3">
+			
+				<li>
+					<a href="./index.html"
+			   class="block text-sm font-medium uppercase tracking-wide text-[#1e1e1e] hover:opacity-70
+			          ">
+						Home
+					</a>
+				</li>
+			
+				<li>
+					<a href="./shop.html"
+			   class="block text-sm font-medium uppercase tracking-wide text-[#1e1e1e] hover:opacity-70
+			          ">
+						Shop
+					</a>
+				</li>
+			
+				<li>
+					<a href="./about.html"
+			   class="block text-sm font-medium uppercase tracking-wide text-[#1e1e1e] hover:opacity-70
+			          ">
+						About
+					</a>
+				</li>
+			
+				<li>
+					<a href="./contact.html"
+			   class="block text-sm font-medium uppercase tracking-wide text-[#1e1e1e] hover:opacity-70
+			          ">
+						Contact
+					</a>
+				</li>
+			
+		</ul>
+	</nav>
+</div>
+
+
+<aside class="cart-drawer" data-cart-drawer aria-label="Shopping cart" aria-hidden="true">
+	<div class="cart-drawer-overlay" data-cart-close></div>
+	<div class="cart-drawer-panel">
+		<div class="cart-drawer-header">
+			<h4>Your Cart</h4>
+			<button class="cart-drawer-close" data-cart-close aria-label="Close cart">&times;</button>
+		</div>
+		<div class="cart-drawer-body" data-cart-items>
+			
+		</div>
+		<div class="cart-drawer-footer" data-cart-footer>
+			<div class="cart-drawer-total">
+				<span>Total</span>
+				<span data-cart-total>$0.00</span>
+			</div>
+			<a href="./cart.html" class="site-btn cart-drawer-view-cart">View Cart</a>
+			<a href="./checkout.html" class="site-btn cart-drawer-checkout">Checkout</a>
+		</div>
+	</div>
+</aside>
+
+
+    <main id="main-content" tabindex="-1">
+      
+
+	<section class="auth-page">
+		<div class="auth-card">
+
+			<!-- Brand panel -->
+			<div class="auth-brand-panel">
+				<div class="auth-brand-inner">
+					<a href="./index.html" class="auth-logo">Seema<span>.</span></a>
+					<h2>Welcome<br>back.</h2>
+					<p>Sign in to access your orders, wishlist, and exclusive member offers.</p>
+					<ul class="auth-perks">
+						<li>
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+						View and track your orders
+					</li>
+						<li>
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+						Save items to your wishlist
+					</li>
+						<li>
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+						Access member-only deals
+					</li>
+					</ul>
+				</div>
+			</div>
+
+			<!-- Form panel -->
+			<div class="auth-form-panel">
+				<div class="auth-form-inner">
+					<h3>Sign in</h3>
+					<p class="auth-sub">New here? <a href="./register.html">Create an account</a>
+					</p>
+
+					<form class="auth-form" novalidate>
+						<div class="auth-field">
+							<label for="si-email">Email Address</label>
+							<input type="email" id="si-email" name="email" placeholder="jane@example.com" autocomplete="email" required>
+						</div>
+
+						<div class="auth-field">
+							<label for="si-password">Password</label>
+							<div class="auth-input-wrap">
+								<input type="password" id="si-password" name="password" placeholder="Your password" autocomplete="current-password" required>
+								<button type="button" class="auth-toggle-pw" aria-label="Show password">
+									<svg class="eye-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+								</button>
+							</div>
+						</div>
+
+						<div class="auth-options">
+							<label class="auth-check">
+								<input type="checkbox" name="remember">
+							Remember me
+						</label>
+							<a href="#" class="auth-forgot">Forgot password?</a>
+						</div>
+
+						<button type="submit" class="auth-btn">Sign In</button>
+					</form>
+				</div>
+			</div>
+
+		</div>
+	</section>
+
+
+    </main>
+
+    <footer class="footer-section spad">
+	<div class="container mx-auto px-4">
+
+		<!-- Newsletter -->
+		<div class="newslatter-form mb-16">
+			<form action="#" novalidate>
+				<input type="email" name="email" placeholder="Your email address" autocomplete="email">
+				<button type="submit">Subscribe to our newsletter</button>
+			</form>
+		</div>
+
+		<!-- Footer widgets -->
+		<div class="footer-widget">
+			<div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+				
+				<div class="single-footer-widget">
+					<h4>
+						About Us
+						
+					</h4>
+					<ul>
+						
+						<li><a href="#">About Us</a></li>
+						
+						<li><a href="#">Community</a></li>
+						
+						<li><a href="#">Jobs</a></li>
+						
+						<li><a href="#">Shipping</a></li>
+						
+						<li><a href="#">Contact Us</a></li>
+						
+					</ul>
+				</div>
+				
+				<div class="single-footer-widget">
+					<h4>
+						Customer Care
+						
+					</h4>
+					<ul>
+						
+						<li><a href="#">Search</a></li>
+						
+						<li><a href="#">Privacy Policy</a></li>
+						
+						<li><a href="#">Lookbook</a></li>
+						
+						<li><a href="#">Shipping &amp; Delivery</a></li>
+						
+						<li><a href="#">Gallery</a></li>
+						
+					</ul>
+				</div>
+				
+				<div class="single-footer-widget">
+					<h4>
+						Our Services
+						
+					</h4>
+					<ul>
+						
+						<li><a href="#">Free Shipping</a></li>
+						
+						<li><a href="#">Free Returns</a></li>
+						
+						<li><a href="#">Our Franchising</a></li>
+						
+						<li><a href="#">Terms &amp; Conditions</a></li>
+						
+						<li><a href="#">Privacy Policy</a></li>
+						
+					</ul>
+				</div>
+				
+				<div class="single-footer-widget">
+					<h4>
+						Information
+						
+					</h4>
+					<ul>
+						
+						<li><a href="#">Payment Methods</a></li>
+						
+						<li><a href="#">Times and Shipping Costs</a></li>
+						
+						<li><a href="#">Product Returns</a></li>
+						
+						<li><a href="#">Shipping Methods</a></li>
+						
+						<li><a href="#">Product Conformity</a></li>
+						
+					</ul>
+				</div>
+				
+			</div>
+		</div>
+
+	</div>
+
+	<!-- Social bar -->
+	<div class="social-links-warp">
+		<div class="container mx-auto px-4">
+			<div class="social-links text-center">
+				
+				<a href="#" class="instagram" aria-label="Instagram">
+					<i class="fa fa-instagram" aria-hidden="true"></i>
+					<span>Instagram</span>
+				</a>
+				
+				<a href="#" class="pinterest" aria-label="Pinterest">
+					<i class="fa fa-pinterest" aria-hidden="true"></i>
+					<span>Pinterest</span>
+				</a>
+				
+				<a href="#" class="facebook" aria-label="Facebook">
+					<i class="fa fa-facebook" aria-hidden="true"></i>
+					<span>Facebook</span>
+				</a>
+				
+				<a href="#" class="twitter" aria-label="Twitter">
+					<i class="fa fa-twitter" aria-hidden="true"></i>
+					<span>Twitter</span>
+				</a>
+				
+				<a href="#" class="youtube" aria-label="YouTube">
+					<i class="fa fa-youtube" aria-hidden="true"></i>
+					<span>YouTube</span>
+				</a>
+				
+				<a href="#" class="tumblr" aria-label="Tumblr">
+					<i class="fa fa-tumblr" aria-hidden="true"></i>
+					<span>Tumblr</span>
+				</a>
+				
+			</div>
+		</div>
+	</div>
+
+	<!-- Copyright -->
+	<div class="container mx-auto px-4 text-center py-6">
+		<p class="text-[#535353] text-sm">&copy; 2026 Seema. All rights reserved.</p>
+	</div>
+</footer>
+
+
+    
+	<script>
+		;
+		(function () {
+			const SVG_EYE = `<svg class="eye-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>`
+			const SVG_EYE_OFF = `<svg class="eye-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/><line x1="1" y1="1" x2="23" y2="23"/></svg>`
+			document
+				.querySelectorAll('.auth-toggle-pw')
+				.forEach((btn) => {
+					btn.addEventListener('click', () => {
+						const input = btn
+							.parentElement
+							.querySelector('input')
+						const show = input.type === 'password'
+						input.type = show
+							? 'text'
+							: 'password'
+						btn.innerHTML = show
+							? SVG_EYE_OFF
+							: SVG_EYE
+						btn.setAttribute(
+							'aria-label', show
+							? 'Hide password'
+							: 'Show password')
+					})
+				})
+		})()
+	</script>
+
+  </body>
+</html>

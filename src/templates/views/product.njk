@@ -1,0 +1,196 @@
+{% extends "../layouts/base.njk" %}
+{% set activePage = "shop" %}
+{% set pageTitle = "Product" %}
+
+{% block content %}
+
+	<!-- Page Add -->
+	<section class="page-add">
+		<div class="container mx-auto px-4">
+			<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+				<div class="lg:col-span-4">
+					<div class="page-breadcrumb">
+						<h2>Shirts<span>.</span></h2>
+						<a href="./index.html">Home</a>
+						<a href="./shop.html">Shop</a>
+						<a class="active" href="#">Dotted Blue Shirt</a>
+					</div>
+				</div>
+				<div class="lg:col-span-8">
+					<img src="/assets/images/add.jpg" alt="">
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Product Page -->
+	<section class="product-page">
+		<div class="container mx-auto px-4">
+			<div class="product-control mb-6">
+				<a href="#">Previous</a>
+				<a href="#">Next</a>
+			</div>
+			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+				<!-- Product images slider -->
+				<div>
+					<div class="product-slider swiper" data-slider>
+						<div class="swiper-wrapper">
+							<div class="swiper-slide">
+								<div class="product-img">
+									<figure>
+										<img src="/assets/images/product/product-1.jpg" alt="Dotted Blue Shirt">
+										<div class="p-status">new</div>
+                                            <div class="discount-badge">35% OFF</div>
+									</figure>
+								</div>
+							</div>
+							<div class="swiper-slide">
+								<div class="product-img">
+									<figure>
+										<img src="/assets/images/product/product-1.jpg" alt="Dotted Blue Shirt">
+										<div class="p-status">new</div>
+                                            <div class="discount-badge">35% OFF</div>
+									</figure>
+								</div>
+							</div>
+						</div>
+						<div class="swiper-button-prev"></div>
+						<div class="swiper-button-next"></div>
+					</div>
+				</div>
+
+				<!-- Product content -->
+				<div>
+					<div class="product-content">
+						<h2>Dotted Blue Shirt</h2>
+						<div class="pc-meta">
+							<div class="price-wrap price-wrap--large"><span class="price-sale">$22.90</span><span class="price-original">$35.00</span><span class="discount-badge">35% OFF</span></div>
+							<div class="rating">
+								<i class="fa fa-star" aria-hidden="true"></i>
+								<i class="fa fa-star" aria-hidden="true"></i>
+								<i class="fa fa-star" aria-hidden="true"></i>
+								<i class="fa fa-star" aria-hidden="true"></i>
+								<i class="fa fa-star" aria-hidden="true"></i>
+							</div>
+						</div>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+
+						<ul class="tags">
+							<li>
+								<span>Category:</span> Shirts</li>
+							<li>
+								<span>Tags:</span> Fashion, Dress, Summer</li>
+						</ul>
+
+						<!-- Quantity + add to cart -->
+						<div class="flex items-center gap-4 my-6">
+							<div class="pro-qty">
+								<input type="number" value="1" min="1" aria-label="Quantity">
+							</div>
+							<button class="site-btn pc-btn" data-add-to-cart
+					        data-product-id="p1" data-product-price="22.90"
+					        data-product-name="Dotted Blue Shirt"
+					        data-product-img="/assets/images/product/product-1.jpg">Add to Cart</button>
+						</div>
+
+						<ul class="p-info">
+							<li>Description</li>
+							<li>Additional Information</li>
+							<li>Reviews</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Related Products -->
+	<section class="related-product spad">
+		<div class="container mx-auto px-4">
+			<div class="section-title text-center mb-10">
+				<h2>Related Products</h2>
+			</div>
+			<div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+				<div class="single-product-item">
+					<figure>
+						<a href="./product.html"><img src="/assets/images/products/img-5.jpg" alt=""></a>
+						<div class="p-status">new</div>
+                                            <div class="discount-badge">35% OFF</div>
+					</figure>
+					<div class="product-text">
+						<h6>Green Dress with details</h6>
+						<div class="price-wrap">
+                                            <span class="price-sale">$22.90</span>
+                                            <span class="price-original">$35.00</span>
+                                        </div>
+					</div>
+					<div class="product-card-actions">
+						<button class="add-to-cart-btn" data-add-to-cart
+					        data-product-id="r1" data-product-price="22.90"
+					        data-product-name="Green Dress with details"
+					        data-product-img="/assets/images/products/img-5.jpg">Add to Cart</button>
+					</div>
+				</div>
+				<div class="single-product-item">
+					<figure>
+						<a href="./product.html"><img src="/assets/images/products/img-6.jpg" alt=""></a>
+						<div class="p-status sale">sale</div>
+                                            <div class="discount-badge">35% OFF</div>
+					</figure>
+					<div class="product-text">
+						<h6>Yellow Maxi Dress</h6>
+						<div class="price-wrap">
+                                            <span class="price-sale">$25.90</span>
+                                            <span class="price-original">$39.90</span>
+                                        </div>
+					</div>
+					<div class="product-card-actions">
+						<button class="add-to-cart-btn" data-add-to-cart
+					        data-product-id="r2" data-product-price="25.90"
+					        data-product-name="Yellow Maxi Dress"
+					        data-product-img="/assets/images/products/img-6.jpg">Add to Cart</button>
+					</div>
+				</div>
+				<div class="single-product-item">
+					<figure>
+						<a href="./product.html"><img src="/assets/images/products/img-7.jpg" alt=""></a>
+					</figure>
+					<div class="product-text">
+						<h6>One piece bodysuit</h6>
+						<div class="price-wrap">
+                                            <span class="price-sale">$19.90</span>
+                                            <span class="price-original">$30.90</span>
+                                        </div>
+					</div>
+					<div class="product-card-actions">
+						<button class="add-to-cart-btn" data-add-to-cart
+					        data-product-id="r3" data-product-price="19.90"
+					        data-product-name="One piece bodysuit"
+					        data-product-img="/assets/images/products/img-7.jpg">Add to Cart</button>
+					</div>
+				</div>
+				<div class="single-product-item">
+					<figure>
+						<a href="./product.html"><img src="/assets/images/products/img-8.jpg" alt=""></a>
+						<div class="p-status popular">popular</div>
+                                            <div class="discount-badge">35% OFF</div>
+					</figure>
+					<div class="product-text">
+						<h6>Blue Dress with details</h6>
+						<div class="price-wrap">
+                                            <span class="price-sale">$35.50</span>
+                                            <span class="price-original">$54.90</span>
+                                        </div>
+					</div>
+					<div class="product-card-actions">
+						<button class="add-to-cart-btn" data-add-to-cart
+					        data-product-id="r4" data-product-price="35.50"
+					        data-product-name="Blue Dress with details"
+					        data-product-img="/assets/images/products/img-8.jpg">Add to Cart</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+{% endblock %}

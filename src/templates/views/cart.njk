@@ -1,0 +1,97 @@
+{% extends "../layouts/base.njk" %}
+{% set activePage = "cart" %}
+{% set pageTitle = "Shopping Cart" %}
+
+{% block content %}
+
+	<!-- Page Add -->
+	<section class="page-add cart-page-add">
+		<div class="container mx-auto px-4">
+			<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+				<div class="lg:col-span-4">
+					<div class="page-breadcrumb">
+						<h2>Cart<span>.</span></h2>
+						<a href="./index.html">Home</a>
+						<a class="active" href="#">Cart</a>
+					</div>
+				</div>
+				<div class="lg:col-span-8">
+					<img src="/assets/images/add.jpg" alt="">
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Cart Page -->
+	<div class="cart-page">
+		<div class="container mx-auto px-4">
+			<div class="cart-table">
+				<table>
+					<thead>
+						<tr>
+							<th class="product-h">Product</th>
+							<th>Price</th>
+							<th class="quan">Quantity</th>
+							<th>Total</th>
+							<th></th>
+						</tr>
+					</thead>
+					<tbody data-cart-page-items>
+						{# populated by Cart.js #}
+					</tbody>
+				</table>
+			</div>
+
+			<!-- Cart actions -->
+			<div class="cart-btn mt-8">
+				<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+					<div class="lg:col-span-6">
+						<div class="coupon-input flex gap-3">
+							<input type="text" placeholder="Enter coupon code"
+                                                       class="border border-gray-300 px-4 py-2 text-sm flex-1 rounded">
+							<button class="site-btn text-sm px-6 py-2">Apply Coupon</button>
+						</div>
+					</div>
+					<div class="lg:col-span-5 lg:col-start-8 text-right flex justify-end gap-3">
+						<button class="site-btn text-sm px-6 py-2" data-cart-clear>Clear Cart</button>
+						<input type="radio" name="shipping" value="free" checked>
+						Free Shipping
+					</label>
+					<label class="flex items-center gap-3 mb-3 text-sm text-gray-600 cursor-pointer">
+						<input type="radio" name="shipping" value="flat">
+						Flat Rate
+					</label>
+					<label class="flex items-center gap-3 mb-3 text-sm text-gray-600 cursor-pointer">
+						<input type="radio" name="shipping" value="local">
+						Local Pickup
+					</label>
+				</div>
+			</div>
+			<!-- Cart total -->
+			<div class="cart-total text-right">
+				<h5 class="text-lg font-bold text-[#1e1e1e] mb-4">Cart Total</h5>
+				<ul class="list-none text-sm text-gray-600 mb-6 space-y-2">
+					<li class="flex justify-between">
+						<span>Subtotal</span>
+						<span data-cart-page-subtotal>$0.00</span></li>
+					<li class="flex justify-between">
+						<span>Shipping</span>
+						<span>Free</span></li>
+					<li class="flex justify-between font-bold text-[#1e1e1e] text-base">
+						<span>Total</span>
+						<span data-cart-page-total>$0.00</span></li>
+				</ul>
+				<div class="flex gap-4 justify-end">
+					<a href="./checkout.html" class="site-btn">Proceed to Checkout</a>
+				</div>
+				<div class="payment-methods mt-6">
+					<img src="/assets/images/mastercard.jpg" alt="MasterCard" class="inline-block mr-2">
+					<img src="/assets/images/paypal.jpg" alt="PayPal" class="inline-block">
+				</div>
+			</div>
+		</div>
+
+	</div>
+</div>
+
+{% endblock %}

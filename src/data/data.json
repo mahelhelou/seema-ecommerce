@@ -1,0 +1,53 @@
+{
+	"site": {
+		"name": "Seema",
+		"lang": "en",
+		"description": "Seema — Your online store",
+		"titleSuffix": " | Seema",
+		"year": 2026
+	},
+	"nav": [
+		{ "label": "Home", "href": "./index.html", "slug": "home" },
+		{ "label": "Shop", "href": "./shop.html", "slug": "shop" },
+		{ "label": "About", "href": "./about.html", "slug": "about" },
+		{ "label": "Contact", "href": "./contact.html", "slug": "contact" }
+	],
+	"footerLinks": {
+		"aboutUs": [
+			{ "label": "About Us", "href": "#" },
+			{ "label": "Community", "href": "#" },
+			{ "label": "Jobs", "href": "#" },
+			{ "label": "Shipping", "href": "#" },
+			{ "label": "Contact Us", "href": "#" }
+		],
+		"customerCare": [
+			{ "label": "Search", "href": "#" },
+			{ "label": "Privacy Policy", "href": "#" },
+			{ "label": "Lookbook", "href": "#" },
+			{ "label": "Shipping & Delivery", "href": "#" },
+			{ "label": "Gallery", "href": "#" }
+		],
+		"services": [
+			{ "label": "Free Shipping", "href": "#" },
+			{ "label": "Free Returns", "href": "#" },
+			{ "label": "Our Franchising", "href": "#" },
+			{ "label": "Terms & Conditions", "href": "#" },
+			{ "label": "Privacy Policy", "href": "#" }
+		],
+		"information": [
+			{ "label": "Payment Methods", "href": "#" },
+			{ "label": "Times and Shipping Costs", "href": "#" },
+			{ "label": "Product Returns", "href": "#" },
+			{ "label": "Shipping Methods", "href": "#" },
+			{ "label": "Product Conformity", "href": "#" }
+		]
+	},
+	"social": [
+		{ "label": "Instagram", "href": "#", "icon": "instagram" },
+		{ "label": "Pinterest", "href": "#", "icon": "pinterest" },
+		{ "label": "Facebook", "href": "#", "icon": "facebook" },
+		{ "label": "Twitter", "href": "#", "icon": "twitter" },
+		{ "label": "YouTube", "href": "#", "icon": "youtube" },
+		{ "label": "Tumblr", "href": "#", "icon": "tumblr" }
+	]
+}

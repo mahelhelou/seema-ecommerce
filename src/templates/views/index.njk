@@ -1,0 +1,385 @@
+{% extends "../layouts/base.njk" %}
+{% set activePage = "home" %}
+{% set pageTitle = "Home" %}
+
+{% block content %}
+
+	<!-- Hero Slider -->
+	<section class="hero-slider">
+		<div class="swiper" data-slider data-slider-loop="true" data-slider-autoplay="5000">
+			<div class="swiper-wrapper">
+				<div class="swiper-slide">
+					<div class="single-slider-item set-bg" style="background-image:url('/assets/images/slider-1.jpg')">
+						<div class="container mx-auto text-center">
+							<h1>{{ site.year }}</h1>
+							<h2>Lookbook.</h2>
+							<a href="#" class="primary-btn">See More</a>
+						</div>
+					</div>
+				</div>
+				<div class="swiper-slide">
+					<div class="single-slider-item set-bg" style="background-image:url('/assets/images/slider-2.jpg')">
+						<div class="container mx-auto text-center">
+							<h1>{{ site.year }}</h1>
+							<h2>Lookbook.</h2>
+							<a href="#" class="primary-btn">See More</a>
+						</div>
+					</div>
+				</div>
+				<div class="swiper-slide">
+					<div class="single-slider-item set-bg" style="background-image:url('/assets/images/slider-3.jpg')">
+						<div class="container mx-auto text-center">
+							<h1>{{ site.year }}</h1>
+							<h2>Lookbook.</h2>
+							<a href="#" class="primary-btn">See More</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="swiper-button-prev"></div>
+			<div class="swiper-button-next"></div>
+			<div class="swiper-pagination"></div>
+		</div>
+	</section>
+
+	<!-- Features Section -->
+	<section class="features-section spad">
+		<div class="features-strip">
+			<div class="container mx-auto px-4">
+				<div class="features-strip__grid">
+
+					<div class="feature-item">
+						<div class="feature-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true"><rect x="1" y="4" width="14" height="12" rx="1.5"/><path d="M15 8h3.5l2.5 3.5V16H15V8z"/><circle cx="5.5" cy="19" r="2"/><circle cx="18.5" cy="19" r="2"/></svg>
+						</div>
+						<div class="feature-body">
+							<h5>Free Shipping</h5>
+							<p>On all orders over $50</p>
+						</div>
+					</div>
+
+					<span class="feature-divider" aria-hidden="true"></span>
+
+					<div class="feature-item">
+						<div class="feature-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true"><path d="M12 2 3 7v6c0 4.97 3.87 9.63 9 10.93C17.13 22.63 21 17.97 21 13V7z"/><polyline points="9 12 11 14 15 10"/></svg>
+						</div>
+						<div class="feature-body">
+							<h5>Money-Back Guarantee</h5>
+							<p>30-day hassle-free returns</p>
+						</div>
+					</div>
+
+					<span class="feature-divider" aria-hidden="true"></span>
+
+					<div class="feature-item">
+						<div class="feature-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+						</div>
+						<div class="feature-body">
+							<h5>24/7 Support</h5>
+							<p>We're here whenever you need us</p>
+						</div>
+					</div>
+
+				</div>
+			</div>
+		</div>
+
+		<!-- Feature Boxes -->
+		<div class="features-box">
+			<div class="container mx-auto px-4">
+				<div class="grid grid-cols-1 lg:grid-cols-2 gap-0">
+					<div>
+						<div class="single-box-item first-box">
+							<img src="/assets/images/f-box-1.jpg" alt="">
+							<div class="box-text">
+								<span class="trend-year">{{ site.year }} Party</span>
+								<h2>Jewelry</h2>
+								<span class="trend-alert">Trend Alert</span>
+								<a href="#" class="primary-btn">See More</a>
+							</div>
+						</div>
+						<div class="single-box-item second-box">
+							<img src="/assets/images/f-box-2.jpg" alt="">
+							<div class="box-text">
+								<span class="trend-year">{{ site.year }} Trend</span>
+								<h2>Footwear</h2>
+								<span class="trend-alert">Bold &amp; Black</span>
+							</div>
+						</div>
+					</div>
+					<div>
+						<div class="single-box-item large-box">
+							<img src="/assets/images/f-box-3.jpg" alt="">
+							<div class="box-text">
+								<span class="trend-year">{{ site.year }} Party</span>
+								<h2>Collection</h2>
+								<div class="trend-alert">Trend Alert</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Latest Products -->
+	<section class="latest-products spad">
+		<div class="container mx-auto px-4">
+			<div class="product-filter text-center mb-10">
+				<div class="section-title mb-4">
+					<h2>Latest Products</h2>
+				</div>
+				<ul class="product-controls" data-tabs>
+					<li class="active" data-tab-trigger data-filter="*">All</li>
+					<li data-tab-trigger data-filter=".dresses">Dresses</li>
+					<li data-tab-trigger data-filter=".bags">Bags</li>
+					<li data-tab-trigger data-filter=".shoes">Shoes</li>
+					<li data-tab-trigger data-filter=".accesories">Accesories</li>
+				</ul>
+			</div>
+			<div class="grid grid-cols-2 lg:grid-cols-4 gap-6" id="product-list">
+				<div class="mix all dresses bags">
+					<div class="single-product-item">
+						<figure>
+							<a href="./product.html"><img src="/assets/images/products/img-1.jpg" alt="Green Dress with details"></a>
+							<div class="p-status">new</div>
+							<div class="discount-badge">35% OFF</div>
+						</figure>
+						<div class="product-text">
+							<h6>Green Dress with details</h6>
+							<div class="price-wrap">
+								<span class="price-sale">$22.90</span>
+								<span class="price-original">$35.00</span>
+							</div>
+						</div>
+						<div class="product-card-actions">
+							<button class="add-to-cart-btn" data-add-to-cart
+						        data-product-id="1" data-product-price="22.90"
+						        data-product-name="Green Dress with details"
+						        data-product-img="/assets/images/products/img-1.jpg">
+							Add to Cart
+						</button>
+						</div>
+					</div>
+				</div>
+				<div class="mix all dresses bags">
+					<div class="single-product-item">
+						<figure>
+							<a href="./product.html"><img src="/assets/images/products/img-2.jpg" alt="Yellow Maxi Dress"></a>
+							<div class="p-status sale">sale</div>
+							<div class="discount-badge">35% OFF</div>
+						</figure>
+						<div class="product-text">
+							<h6>Yellow Maxi Dress</h6>
+							<div class="price-wrap">
+								<span class="price-sale">$25.90</span>
+								<span class="price-original">$39.90</span>
+							</div>
+						</div>
+						<div class="product-card-actions">
+							<button class="add-to-cart-btn" data-add-to-cart
+						        data-product-id="2" data-product-price="25.90"
+						        data-product-name="Yellow Maxi Dress"
+						        data-product-img="/assets/images/products/img-2.jpg">
+							Add to Cart
+						</button>
+						</div>
+					</div>
+				</div>
+				<div class="mix all shoes accesories">
+					<div class="single-product-item">
+						<figure>
+							<a href="./product.html"><img src="/assets/images/products/img-3.jpg" alt="One piece bodysuit"></a>
+							<div class="p-status">new</div>
+							<div class="discount-badge">35% OFF</div>
+						</figure>
+						<div class="product-text">
+							<h6>One piece bodysuit</h6>
+							<div class="price-wrap">
+								<span class="price-sale">$19.90</span>
+								<span class="price-original">$30.90</span>
+							</div>
+						</div>
+						<div class="product-card-actions">
+							<button class="add-to-cart-btn" data-add-to-cart
+						        data-product-id="3" data-product-price="19.90"
+						        data-product-name="One piece bodysuit"
+						        data-product-img="/assets/images/products/img-3.jpg">
+							Add to Cart
+						</button>
+						</div>
+					</div>
+				</div>
+				<div class="mix all shoes accesories">
+					<div class="single-product-item">
+						<figure>
+							<a href="./product.html"><img src="/assets/images/products/img-4.jpg" alt="Blue Dress with details"></a>
+							<div class="p-status popular">popular</div>
+							<div class="discount-badge">35% OFF</div>
+						</figure>
+						<div class="product-text">
+							<h6>Blue Dress with details</h6>
+							<div class="price-wrap">
+								<span class="price-sale">$35.50</span>
+								<span class="price-original">$54.90</span>
+							</div>
+						</div>
+						<div class="product-card-actions">
+							<button class="add-to-cart-btn" data-add-to-cart
+						        data-product-id="4" data-product-price="35.50"
+						        data-product-name="Blue Dress with details"
+						        data-product-img="/assets/images/products/img-4.jpg">
+							Add to Cart
+						</button>
+						</div>
+					</div>
+				</div>
+				<div class="mix all dresses shoes">
+					<div class="single-product-item">
+						<figure>
+							<a href="./product.html"><img src="/assets/images/products/img-5.jpg" alt="Green Dress with details"></a>
+							<div class="p-status">new</div>
+							<div class="discount-badge">35% OFF</div>
+						</figure>
+						<div class="product-text">
+							<h6>Green Dress with details</h6>
+							<div class="price-wrap">
+								<span class="price-sale">$22.90</span>
+								<span class="price-original">$35.00</span>
+							</div>
+						</div>
+						<div class="product-card-actions">
+							<button class="add-to-cart-btn" data-add-to-cart
+						        data-product-id="5" data-product-price="22.90"
+						        data-product-name="Green Dress with details"
+						        data-product-img="/assets/images/products/img-5.jpg">
+							Add to Cart
+						</button>
+						</div>
+					</div>
+				</div>
+				<div class="mix all accesories bags">
+					<div class="single-product-item">
+						<figure>
+							<a href="./product.html"><img src="/assets/images/products/img-6.jpg" alt="Yellow Maxi Dress"></a>
+							<div class="p-status sale">sale</div>
+							<div class="discount-badge">35% OFF</div>
+						</figure>
+						<div class="product-text">
+							<h6>Yellow Maxi Dress</h6>
+							<div class="price-wrap">
+								<span class="price-sale">$25.90</span>
+								<span class="price-original">$39.90</span>
+							</div>
+						</div>
+						<div class="product-card-actions">
+							<button class="add-to-cart-btn" data-add-to-cart
+						        data-product-id="6" data-product-price="25.90"
+						        data-product-name="Yellow Maxi Dress"
+						        data-product-img="/assets/images/products/img-6.jpg">
+							Add to Cart
+						</button>
+						</div>
+					</div>
+				</div>
+				<div class="mix all dresses bags">
+					<div class="single-product-item">
+						<figure>
+							<a href="./product.html"><img src="/assets/images/products/img-7.jpg" alt="One piece bodysuit"></a>
+							<div class="discount-badge">35% OFF</div>
+						</figure>
+						<div class="product-text">
+							<h6>One piece bodysuit</h6>
+							<div class="price-wrap">
+								<span class="price-sale">$19.90</span>
+								<span class="price-original">$30.90</span>
+							</div>
+						</div>
+						<div class="product-card-actions">
+							<button class="add-to-cart-btn" data-add-to-cart
+						        data-product-id="7" data-product-price="19.90"
+						        data-product-name="One piece bodysuit"
+						        data-product-img="/assets/images/products/img-7.jpg">
+							Add to Cart
+						</button>
+						</div>
+					</div>
+				</div>
+				<div class="mix all accesories bags">
+					<div class="single-product-item">
+						<figure>
+							<a href="./product.html"><img src="/assets/images/products/img-8.jpg" alt="Blue Dress with details"></a>
+							<div class="p-status popular">popular</div>
+							<div class="discount-badge">35% OFF</div>
+						</figure>
+						<div class="product-text">
+							<h6>Blue Dress with details</h6>
+							<div class="price-wrap">
+								<span class="price-sale">$35.50</span>
+								<span class="price-original">$54.90</span>
+							</div>
+						</div>
+						<div class="product-card-actions">
+							<button class="add-to-cart-btn" data-add-to-cart
+						        data-product-id="8" data-product-price="35.50"
+						        data-product-name="Blue Dress with details"
+						        data-product-img="/assets/images/products/img-8.jpg">
+							Add to Cart
+						</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Lookbook Section -->
+	<section class="lookbok-section">
+		<div class="container-fluid px-0">
+			<div class="grid grid-cols-1 lg:grid-cols-12">
+				<div class="lg:col-span-4 lg:col-start-2">
+					<div class="lookbok-left">
+						<div class="section-title">
+							<h2>{{ site.year }}
+								<br>#lookbook</h2>
+						</div>
+						<p>Fusce urna quam, euismod sit amet mollis quis, vestibulum quis velit. Vestibulum malesuada aliquet libero viverra cursus. Aliquam erat volutpat. Morbi id dictum quam, ut commodo lorem. In at nisi nec arcu porttitor aliquet vitae at dui.</p>
+						<a href="#" class="primary-btn look-btn">See More</a>
+					</div>
+				</div>
+				<div class="lg:col-span-5 lg:col-start-7">
+					<div class="lookbok-pic">
+						<img src="/assets/images/lookbok.jpg" alt="Lookbook">
+						<div class="pic-text">fashion</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Logo Section -->
+	<div class="logo-section spad">
+		<div class="swiper" data-slider data-slider-per-view="5" data-slider-loop="true" data-slider-autoplay="3000">
+			<div class="swiper-wrapper">
+				<div class="swiper-slide">
+					<div class="logo-item"><img src="/assets/images/logos/logo-1.png" alt="Brand 1"></div>
+				</div>
+				<div class="swiper-slide">
+					<div class="logo-item"><img src="/assets/images/logos/logo-2.png" alt="Brand 2"></div>
+				</div>
+				<div class="swiper-slide">
+					<div class="logo-item"><img src="/assets/images/logos/logo-3.png" alt="Brand 3"></div>
+				</div>
+				<div class="swiper-slide">
+					<div class="logo-item"><img src="/assets/images/logos/logo-4.png" alt="Brand 4"></div>
+				</div>
+				<div class="swiper-slide">
+					<div class="logo-item"><img src="/assets/images/logos/logo-5.png" alt="Brand 5"></div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+{% endblock %}

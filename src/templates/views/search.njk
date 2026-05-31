@@ -1,0 +1,69 @@
+{% extends "../layouts/base.njk" %}
+{% set activePage = "search" %}
+{% set pageTitle = "Search Results" %}
+
+{% block content %}
+
+	{# ── Page breadcrumb ─────────────────────────────────────────────────────── #}
+	<section class="page-add">
+		<div class="container mx-auto px-4">
+			<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+				<div class="lg:col-span-4">
+					<div class="page-breadcrumb">
+						<h2>Search<span>.</span></h2>
+						<a href="./index.html">Home</a>
+						<a class="active" href="#">Results</a>
+					</div>
+				</div>
+				<div class="lg:col-span-8">
+					<img src="/assets/images/add.jpg" alt="">
+				</div>
+			</div>
+		</div>
+	</section>
+
+	{# ── Search form ─────────────────────────────────────────────────────────── #}
+	<section class="search-results-section spad">
+		<div class="container mx-auto px-4">
+
+			{# Inline search bar so users can refine the query #}
+			<form class="search-results-form" role="search" action="./search.html" method="get">
+				<label for="search-results-input" class="sr-only">Refine search</label>
+				<div class="search-results-input-wrap">
+					<input
+					type="search"
+					id="search-results-input"
+					name="q"
+					placeholder="Search again..."
+					autocomplete="off"
+				>
+					<button type="submit" aria-label="Search">
+						<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+					</button>
+				</div>
+			</form>
+
+			{# Results meta (populated by JS) #}
+			<p class="search-results-meta" data-results-meta></p>
+
+			{# ── Results grid (populated by JS) ─────────────────────────────── #}
+			<div class="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-10" id="search-results-grid">
+				{# Placeholder cards visible before JS hydrates the page #}
+				<noscript>
+					<p class="col-span-full text-center text-gray-500 py-16">
+					Please enable JavaScript to see search results.
+				</p>
+				</noscript>
+			</div>
+
+			{# Empty-state (shown by JS when 0 results) #}
+			<div class="search-empty-state hidden text-center py-20" data-empty-state>
+				<p class="text-4xl font-bold text-[#1e1e1e] mb-4">No results found.</p>
+				<p class="text-gray-500 mb-8">We couldn&rsquo;t find anything for &ldquo;<span data-empty-query></span>&rdquo;. Try a different keyword.</p>
+				<a href="./shop.html" class="site-btn">Browse All Products</a>
+			</div>
+
+		</div>
+	</section>
+
+{% endblock %}

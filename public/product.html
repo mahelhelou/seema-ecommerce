@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Seema — Your online store">
+    <title>Seema</title>
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+
+    
+
+    
+    <script type="module" crossorigin src="./assets/app_2026_05_25_13_4913.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main_2026_05_25_13_49.css">
+  </head>
+  <body class="antialiased text-gray-900 bg-white">
+
+    
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-black focus:text-white focus:rounded">
+      Skip to main content
+    </a>
+
+    
+<div class="search-model" data-search-overlay>
+	<div class="search-model-inner">
+		<button class="search-close-switch" data-search-close aria-label="Close search">&times;</button>
+		<form class="search-model-form" role="search">
+			<label for="search-input" class="sr-only">Search</label>
+			<input type="search" id="search-input" name="q" placeholder="What are you looking for?" autocomplete="off">
+			<span class="search-model-hint">Press Enter to search &nbsp;&middot;&nbsp; Esc to close</span>
+		</form>
+	</div>
+</div>
+
+
+<div id="preloder">
+	<div class="loader"></div>
+</div>
+<script>
+	document.addEventListener('DOMContentLoaded', function () {
+		var el = document.getElementById('preloder')
+		if (el) {
+			el.style.transition = 'opacity 0.35s'
+			el.style.opacity = '0'
+			setTimeout(function () {
+				el.style.display = 'none'
+			}, 400)
+		}
+	})
+</script>
+
+
+<div class="announcement-bar" data-announcement-bar role="alert">
+	<p class="announcement-text">
+		&#127881; Summer Sale &mdash; <strong>30% off</strong> on all dresses. Use code: <strong>30OFF</strong> &nbsp;&bull;&nbsp; Free shipping on orders over $30
+	</p>
+	<button class="announcement-close" data-announcement-close aria-label="Dismiss announcement">&times;</button>
+</div>
+
+
+<div class="sticky top-0 z-[200] bg-white">
+	<header class="header-section site-header" data-header>
+		<div class="container-fluid px-[45px]">
+			<div class="inner-header flex items-center justify-between py-5">
+				<!-- Left: Logo -->
+				<div class="logo">
+					<a href="./index.html" class="brand-logo-text">Seema</a>
+				</div>
+
+				<!-- Center: Main Menu -->
+				<nav class="main-menu hidden lg:block" aria-label="Main navigation">
+					<ul class="flex items-center gap-10">
+						
+							<li class="relative">
+								<a href="./index.html" class="uppercase font-bold text-sm tracking-wide transition pb-1 text-gray-600 hover:text-black">
+									Home
+								</a>
+							</li>
+						
+							<li class="relative">
+								<a href="./shop.html" class="uppercase font-bold text-sm tracking-wide transition pb-1 text-black border-b-2 border-black">
+									Shop
+								</a>
+							</li>
+						
+							<li class="relative">
+								<a href="./about.html" class="uppercase font-bold text-sm tracking-wide transition pb-1 text-gray-600 hover:text-black">
+									About
+								</a>
+							</li>
+						
+							<li class="relative">
+								<a href="./contact.html" class="uppercase font-bold text-sm tracking-wide transition pb-1 text-gray-600 hover:text-black">
+									Contact
+								</a>
+							</li>
+						
+					</ul>
+				</nav>
+
+				<!-- Right: User Access & Icons -->
+				<div class="header-right-wrapper flex items-center gap-8">
+					<div class="user-access hidden lg:flex items-center gap-4 text-sm font-bold uppercase text-gray-900">
+						<a href="./register.html" class="hover:text-gray-500 transition">Register</a>
+						<a href="./signin.html" class="in hover:text-gray-500 transition border-l border-gray-300 pl-4">Sign in</a>
+					</div>
+
+					<div class="header-right flex items-center gap-4">
+						<button class="header-icon-btn" data-search-toggle aria-label="Search">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+						</button>
+						<a href="#" class="header-icon-btn hidden sm:block" aria-label="Account">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+						</a>
+						<button class="cart-icon-btn" data-cart-toggle aria-label="Open cart" aria-expanded="false">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+							<span class="cart-badge" data-cart-count>0</span>
+						</button>
+					</div>
+
+					<button data-menu-toggle class="lg:hidden p-1 ml-2" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+						<span class="block w-6 h-0.5 bg-[#1e1e1e] mb-1.5"></span>
+						<span class="block w-6 h-0.5 bg-[#1e1e1e] mb-1.5"></span>
+						<span class="block w-6 h-0.5 bg-[#1e1e1e]"></span>
+					</button>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	
+	<nav id="mobile-nav" data-mobile-nav
+     class="lg:hidden overflow-hidden max-h-0 transition-all duration-300 bg-white border-t border-gray-200 [&.is-open]:max-h-96"
+     aria-label="Mobile navigation">
+		<ul class="px-10 py-4 flex flex-col gap-3">
+			
+				<li>
+					<a href="./index.html"
+			   class="block text-sm font-medium uppercase tracking-wide text-[#1e1e1e] hover:opacity-70
+			          ">
+						Home
+					</a>
+				</li>
+			
+				<li>
+					<a href="./shop.html"
+			   class="block text-sm font-medium uppercase tracking-wide text-[#1e1e1e] hover:opacity-70
+			          font-bold">
+						Shop
+					</a>
+				</li>
+			
+				<li>
+					<a href="./about.html"
+			   class="block text-sm font-medium uppercase tracking-wide text-[#1e1e1e] hover:opacity-70
+			          ">
+						About
+					</a>
+				</li>
+			
+				<li>
+					<a href="./contact.html"
+			   class="block text-sm font-medium uppercase tracking-wide text-[#1e1e1e] hover:opacity-70
+			          ">
+						Contact
+					</a>
+				</li>
+			
+		</ul>
+	</nav>
+</div>
+
+
+<aside class="cart-drawer" data-cart-drawer aria-label="Shopping cart" aria-hidden="true">
+	<div class="cart-drawer-overlay" data-cart-close></div>
+	<div class="cart-drawer-panel">
+		<div class="cart-drawer-header">
+			<h4>Your Cart</h4>
+			<button class="cart-drawer-close" data-cart-close aria-label="Close cart">&times;</button>
+		</div>
+		<div class="cart-drawer-body" data-cart-items>
+			
+		</div>
+		<div class="cart-drawer-footer" data-cart-footer>
+			<div class="cart-drawer-total">
+				<span>Total</span>
+				<span data-cart-total>$0.00</span>
+			</div>
+			<a href="./cart.html" class="site-btn cart-drawer-view-cart">View Cart</a>
+			<a href="./checkout.html" class="site-btn cart-drawer-checkout">Checkout</a>
+		</div>
+	</div>
+</aside>
+
+
+    <main id="main-content" tabindex="-1">
+      
+
+	<!-- Page Add -->
+	<section class="page-add">
+		<div class="container mx-auto px-4">
+			<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+				<div class="lg:col-span-4">
+					<div class="page-breadcrumb">
+						<h2>Shirts<span>.</span></h2>
+						<a href="./index.html">Home</a>
+						<a href="./shop.html">Shop</a>
+						<a class="active" href="#">Dotted Blue Shirt</a>
+					</div>
+				</div>
+				<div class="lg:col-span-8">
+					<img src="./assets/add.jpg" alt="">
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Product Page -->
+	<section class="product-page">
+		<div class="container mx-auto px-4">
+			<div class="product-control mb-6">
+				<a href="#">Previous</a>
+				<a href="#">Next</a>
+			</div>
+			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+				<!-- Product images slider -->
+				<div>
+					<div class="product-slider swiper" data-slider>
+						<div class="swiper-wrapper">
+							<div class="swiper-slide">
+								<div class="product-img">
+									<figure>
+										<img src="./assets/product-1.jpg" alt="Dotted Blue Shirt">
+										<div class="p-status">new</div>
+                                            <div class="discount-badge">35% OFF</div>
+									</figure>
+								</div>
+							</div>
+							<div class="swiper-slide">
+								<div class="product-img">
+									<figure>
+										<img src="./assets/product-1.jpg" alt="Dotted Blue Shirt">
+										<div class="p-status">new</div>
+                                            <div class="discount-badge">35% OFF</div>
+									</figure>
+								</div>
+							</div>
+						</div>
+						<div class="swiper-button-prev"></div>
+						<div class="swiper-button-next"></div>
+					</div>
+				</div>
+
+				<!-- Product content -->
+				<div>
+					<div class="product-content">
+						<h2>Dotted Blue Shirt</h2>
+						<div class="pc-meta">
+							<div class="price-wrap price-wrap--large"><span class="price-sale">$22.90</span><span class="price-original">$35.00</span><span class="discount-badge">35% OFF</span></div>
+							<div class="rating">
+								<i class="fa fa-star" aria-hidden="true"></i>
+								<i class="fa fa-star" aria-hidden="true"></i>
+								<i class="fa fa-star" aria-hidden="true"></i>
+								<i class="fa fa-star" aria-hidden="true"></i>
+								<i class="fa fa-star" aria-hidden="true"></i>
+							</div>
+						</div>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+
+						<ul class="tags">
+							<li>
+								<span>Category:</span> Shirts</li>
+							<li>
+								<span>Tags:</span> Fashion, Dress, Summer</li>
+						</ul>
+
+						<!-- Quantity + add to cart -->
+						<div class="flex items-center gap-4 my-6">
+							<div class="pro-qty">
+								<input type="number" value="1" min="1" aria-label="Quantity">
+							</div>
+							<button class="site-btn pc-btn" data-add-to-cart
+					        data-product-id="p1" data-product-price="22.90"
+					        data-product-name="Dotted Blue Shirt"
+					        data-product-img="/assets/images/product/product-1.jpg">Add to Cart</button>
+						</div>
+
+						<ul class="p-info">
+							<li>Description</li>
+							<li>Additional Information</li>
+							<li>Reviews</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Related Products -->
+	<section class="related-product spad">
+		<div class="container mx-auto px-4">
+			<div class="section-title text-center mb-10">
+				<h2>Related Products</h2>
+			</div>
+			<div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+				<div class="single-product-item">
+					<figure>
+						<a href="./product.html"><img src="./assets/img-5.jpg" alt=""></a>
+						<div class="p-status">new</div>
+                                            <div class="discount-badge">35% OFF</div>
+					</figure>
+					<div class="product-text">
+						<h6>Green Dress with details</h6>
+						<div class="price-wrap">
+                                            <span class="price-sale">$22.90</span>
+                                            <span class="price-original">$35.00</span>
+                                        </div>
+					</div>
+					<div class="product-card-actions">
+						<button class="add-to-cart-btn" data-add-to-cart
+					        data-product-id="r1" data-product-price="22.90"
+					        data-product-name="Green Dress with details"
+					        data-product-img="/assets/images/products/img-5.jpg">Add to Cart</button>
+					</div>
+				</div>
+				<div class="single-product-item">
+					<figure>
+						<a href="./product.html"><img src="./assets/img-6.jpg" alt=""></a>
+						<div class="p-status sale">sale</div>
+                                            <div class="discount-badge">35% OFF</div>
+					</figure>
+					<div class="product-text">
+						<h6>Yellow Maxi Dress</h6>
+						<div class="price-wrap">
+                                            <span class="price-sale">$25.90</span>
+                                            <span class="price-original">$39.90</span>
+                                        </div>
+					</div>
+					<div class="product-card-actions">
+						<button class="add-to-cart-btn" data-add-to-cart
+					        data-product-id="r2" data-product-price="25.90"
+					        data-product-name="Yellow Maxi Dress"
+					        data-product-img="/assets/images/products/img-6.jpg">Add to Cart</button>
+					</div>
+				</div>
+				<div class="single-product-item">
+					<figure>
+						<a href="./product.html"><img src="./assets/img-7.jpg" alt=""></a>
+					</figure>
+					<div class="product-text">
+						<h6>One piece bodysuit</h6>
+						<div class="price-wrap">
+                                            <span class="price-sale">$19.90</span>
+                                            <span class="price-original">$30.90</span>
+                                        </div>
+					</div>
+					<div class="product-card-actions">
+						<button class="add-to-cart-btn" data-add-to-cart
+					        data-product-id="r3" data-product-price="19.90"
+					        data-product-name="One piece bodysuit"
+					        data-product-img="/assets/images/products/img-7.jpg">Add to Cart</button>
+					</div>
+				</div>
+				<div class="single-product-item">
+					<figure>
+						<a href="./product.html"><img src="./assets/img-8.jpg" alt=""></a>
+						<div class="p-status popular">popular</div>
+                                            <div class="discount-badge">35% OFF</div>
+					</figure>
+					<div class="product-text">
+						<h6>Blue Dress with details</h6>
+						<div class="price-wrap">
+                                            <span class="price-sale">$35.50</span>
+                                            <span class="price-original">$54.90</span>
+                                        </div>
+					</div>
+					<div class="product-card-actions">
+						<button class="add-to-cart-btn" data-add-to-cart
+					        data-product-id="r4" data-product-price="35.50"
+					        data-product-name="Blue Dress with details"
+					        data-product-img="/assets/images/products/img-8.jpg">Add to Cart</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+    </main>
+
+    <footer class="footer-section spad">
+	<div class="container mx-auto px-4">
+
+		<!-- Newsletter -->
+		<div class="newslatter-form mb-16">
+			<form action="#" novalidate>
+				<input type="email" name="email" placeholder="Your email address" autocomplete="email">
+				<button type="submit">Subscribe to our newsletter</button>
+			</form>
+		</div>
+
+		<!-- Footer widgets -->
+		<div class="footer-widget">
+			<div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+				
+				<div class="single-footer-widget">
+					<h4>
+						About Us
+						
+					</h4>
+					<ul>
+						
+						<li><a href="#">About Us</a></li>
+						
+						<li><a href="#">Community</a></li>
+						
+						<li><a href="#">Jobs</a></li>
+						
+						<li><a href="#">Shipping</a></li>
+						
+						<li><a href="#">Contact Us</a></li>
+						
+					</ul>
+				</div>
+				
+				<div class="single-footer-widget">
+					<h4>
+						Customer Care
+						
+					</h4>
+					<ul>
+						
+						<li><a href="#">Search</a></li>
+						
+						<li><a href="#">Privacy Policy</a></li>
+						
+						<li><a href="#">Lookbook</a></li>
+						
+						<li><a href="#">Shipping &amp; Delivery</a></li>
+						
+						<li><a href="#">Gallery</a></li>
+						
+					</ul>
+				</div>
+				
+				<div class="single-footer-widget">
+					<h4>
+						Our Services
+						
+					</h4>
+					<ul>
+						
+						<li><a href="#">Free Shipping</a></li>
+						
+						<li><a href="#">Free Returns</a></li>
+						
+						<li><a href="#">Our Franchising</a></li>
+						
+						<li><a href="#">Terms &amp; Conditions</a></li>
+						
+						<li><a href="#">Privacy Policy</a></li>
+						
+					</ul>
+				</div>
+				
+				<div class="single-footer-widget">
+					<h4>
+						Information
+						
+					</h4>
+					<ul>
+						
+						<li><a href="#">Payment Methods</a></li>
+						
+						<li><a href="#">Times and Shipping Costs</a></li>
+						
+						<li><a href="#">Product Returns</a></li>
+						
+						<li><a href="#">Shipping Methods</a></li>
+						
+						<li><a href="#">Product Conformity</a></li>
+						
+					</ul>
+				</div>
+				
+			</div>
+		</div>
+
+	</div>
+
+	<!-- Social bar -->
+	<div class="social-links-warp">
+		<div class="container mx-auto px-4">
+			<div class="social-links text-center">
+				
+				<a href="#" class="instagram" aria-label="Instagram">
+					<i class="fa fa-instagram" aria-hidden="true"></i>
+					<span>Instagram</span>
+				</a>
+				
+				<a href="#" class="pinterest" aria-label="Pinterest">
+					<i class="fa fa-pinterest" aria-hidden="true"></i>
+					<span>Pinterest</span>
+				</a>
+				
+				<a href="#" class="facebook" aria-label="Facebook">
+					<i class="fa fa-facebook" aria-hidden="true"></i>
+					<span>Facebook</span>
+				</a>
+				
+				<a href="#" class="twitter" aria-label="Twitter">
+					<i class="fa fa-twitter" aria-hidden="true"></i>
+					<span>Twitter</span>
+				</a>
+				
+				<a href="#" class="youtube" aria-label="YouTube">
+					<i class="fa fa-youtube" aria-hidden="true"></i>
+					<span>YouTube</span>
+				</a>
+				
+				<a href="#" class="tumblr" aria-label="Tumblr">
+					<i class="fa fa-tumblr" aria-hidden="true"></i>
+					<span>Tumblr</span>
+				</a>
+				
+			</div>
+		</div>
+	</div>
+
+	<!-- Copyright -->
+	<div class="container mx-auto px-4 text-center py-6">
+		<p class="text-[#535353] text-sm">&copy; 2026 Seema. All rights reserved.</p>
+	</div>
+</footer>
+
+
+    
+  </body>
+</html>

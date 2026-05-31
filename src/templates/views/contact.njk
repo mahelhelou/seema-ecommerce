@@ -1,0 +1,83 @@
+{% extends "../layouts/base.njk" %}
+{% set activePage = "contact" %}
+{% set pageTitle = "Contact Us" %}
+
+{% block content %}
+
+<!-- Page Add -->
+<section class="page-add">
+	<div class="container mx-auto px-4">
+		<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+			<div class="lg:col-span-4">
+				<div class="page-breadcrumb">
+					<h2>Contact us<span>.</span></h2>
+				</div>
+			</div>
+			<div class="lg:col-span-8">
+				<img src="/assets/images/add.jpg" alt="">
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Contact Section -->
+<div class="contact-section">
+	<div class="container mx-auto px-4">
+		<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+			<!-- Contact form -->
+			<div class="lg:col-span-8">
+				<form action="#" class="contact-form" novalidate>
+					<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+						<input type="text" placeholder="First Name" autocomplete="given-name">
+						<input type="text" placeholder="Last Name" autocomplete="family-name">
+					</div>
+					<input type="email" placeholder="E-mail" autocomplete="email">
+					<input type="text" placeholder="Subject">
+					<textarea placeholder="Message" rows="6"></textarea>
+					<div class="text-right">
+						<button type="submit">Send message</button>
+					</div>
+				</form>
+			</div>
+
+			<!-- Contact widget -->
+			<div class="lg:col-span-3 lg:col-start-10">
+				<div class="contact-widget">
+					<div class="cw-item">
+						<h5>Location</h5>
+						<ul>
+							<li>1525 Awesome Lane,</li>
+							<li>Los Angeles, CA</li>
+						</ul>
+					</div>
+					<div class="cw-item">
+						<h5>Phone</h5>
+						<ul>
+							<li>+1 (603) 535-4592</li>
+							<li>+1 (603) 535-4556</li>
+						</ul>
+					</div>
+					<div class="cw-item">
+						<h5>E-mail</h5>
+						<ul>
+							<li>info@seema.com</li>
+							<li>support@seema.com</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Map -->
+		<div class="map mt-12">
+			<iframe
+				src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d423283.4355669362!2d-118.69192049700558!3d34.02016130653294!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2c75ddc27da13%3A0xe22feff3e25e2789!2sLos%20Angeles%2C%20CA%2C%20USA!5e0!3m2!1sen!2s!4v1617000000000!5m2!1sen!2s"
+				width="100%" height="400" loading="lazy"
+				title="Store location map" referrerpolicy="no-referrer-when-downgrade"
+				allowfullscreen>
+			</iframe>
+		</div>
+	</div>
+</div>
+
+{% endblock %}

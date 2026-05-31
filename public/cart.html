@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Seema — Your online store">
+    <title>Seema</title>
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+
+    
+
+    
+    <script type="module" crossorigin src="./assets/app_2026_05_25_13_4913.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main_2026_05_25_13_49.css">
+  </head>
+  <body class="antialiased text-gray-900 bg-white">
+
+    
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-black focus:text-white focus:rounded">
+      Skip to main content
+    </a>
+
+    
+<div class="search-model" data-search-overlay>
+	<div class="search-model-inner">
+		<button class="search-close-switch" data-search-close aria-label="Close search">&times;</button>
+		<form class="search-model-form" role="search">
+			<label for="search-input" class="sr-only">Search</label>
+			<input type="search" id="search-input" name="q" placeholder="What are you looking for?" autocomplete="off">
+			<span class="search-model-hint">Press Enter to search &nbsp;&middot;&nbsp; Esc to close</span>
+		</form>
+	</div>
+</div>
+
+
+<div id="preloder">
+	<div class="loader"></div>
+</div>
+<script>
+	document.addEventListener('DOMContentLoaded', function () {
+		var el = document.getElementById('preloder')
+		if (el) {
+			el.style.transition = 'opacity 0.35s'
+			el.style.opacity = '0'
+			setTimeout(function () {
+				el.style.display = 'none'
+			}, 400)
+		}
+	})
+</script>
+
+
+<div class="announcement-bar" data-announcement-bar role="alert">
+	<p class="announcement-text">
+		&#127881; Summer Sale &mdash; <strong>30% off</strong> on all dresses. Use code: <strong>30OFF</strong> &nbsp;&bull;&nbsp; Free shipping on orders over $30
+	</p>
+	<button class="announcement-close" data-announcement-close aria-label="Dismiss announcement">&times;</button>
+</div>
+
+
+<div class="sticky top-0 z-[200] bg-white">
+	<header class="header-section site-header" data-header>
+		<div class="container-fluid px-[45px]">
+			<div class="inner-header flex items-center justify-between py-5">
+				<!-- Left: Logo -->
+				<div class="logo">
+					<a href="./index.html" class="brand-logo-text">Seema</a>
+				</div>
+
+				<!-- Center: Main Menu -->
+				<nav class="main-menu hidden lg:block" aria-label="Main navigation">
+					<ul class="flex items-center gap-10">
+						
+							<li class="relative">
+								<a href="./index.html" class="uppercase font-bold text-sm tracking-wide transition pb-1 text-gray-600 hover:text-black">
+									Home
+								</a>
+							</li>
+						
+							<li class="relative">
+								<a href="./shop.html" class="uppercase font-bold text-sm tracking-wide transition pb-1 text-gray-600 hover:text-black">
+									Shop
+								</a>
+							</li>
+						
+							<li class="relative">
+								<a href="./about.html" class="uppercase font-bold text-sm tracking-wide transition pb-1 text-gray-600 hover:text-black">
+									About
+								</a>
+							</li>
+						
+							<li class="relative">
+								<a href="./contact.html" class="uppercase font-bold text-sm tracking-wide transition pb-1 text-gray-600 hover:text-black">
+									Contact
+								</a>
+							</li>
+						
+					</ul>
+				</nav>
+
+				<!-- Right: User Access & Icons -->
+				<div class="header-right-wrapper flex items-center gap-8">
+					<div class="user-access hidden lg:flex items-center gap-4 text-sm font-bold uppercase text-gray-900">
+						<a href="./register.html" class="hover:text-gray-500 transition">Register</a>
+						<a href="./signin.html" class="in hover:text-gray-500 transition border-l border-gray-300 pl-4">Sign in</a>
+					</div>
+
+					<div class="header-right flex items-center gap-4">
+						<button class="header-icon-btn" data-search-toggle aria-label="Search">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+						</button>
+						<a href="#" class="header-icon-btn hidden sm:block" aria-label="Account">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+						</a>
+						<button class="cart-icon-btn" data-cart-toggle aria-label="Open cart" aria-expanded="false">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+							<span class="cart-badge" data-cart-count>0</span>
+						</button>
+					</div>
+
+					<button data-menu-toggle class="lg:hidden p-1 ml-2" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+						<span class="block w-6 h-0.5 bg-[#1e1e1e] mb-1.5"></span>
+						<span class="block w-6 h-0.5 bg-[#1e1e1e] mb-1.5"></span>
+						<span class="block w-6 h-0.5 bg-[#1e1e1e]"></span>
+					</button>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	
+	<nav id="mobile-nav" data-mobile-nav
+     class="lg:hidden overflow-hidden max-h-0 transition-all duration-300 bg-white border-t border-gray-200 [&.is-open]:max-h-96"
+     aria-label="Mobile navigation">
+		<ul class="px-10 py-4 flex flex-col gap-3">
+			
+				<li>
+					<a href="./index.html"
+			   class="block text-sm font-medium uppercase tracking-wide text-[#1e1e1e] hover:opacity-70
+			          ">
+						Home
+					</a>
+				</li>
+			
+				<li>
+					<a href="./shop.html"
+			   class="block text-sm font-medium uppercase tracking-wide text-[#1e1e1e] hover:opacity-70
+			          ">
+						Shop
+					</a>
+				</li>
+			
+				<li>
+					<a href="./about.html"
+			   class="block text-sm font-medium uppercase tracking-wide text-[#1e1e1e] hover:opacity-70
+			          ">
+						About
+					</a>
+				</li>
+			
+				<li>
+					<a href="./contact.html"
+			   class="block text-sm font-medium uppercase tracking-wide text-[#1e1e1e] hover:opacity-70
+			          ">
+						Contact
+					</a>
+				</li>
+			
+		</ul>
+	</nav>
+</div>
+
+
+<aside class="cart-drawer" data-cart-drawer aria-label="Shopping cart" aria-hidden="true">
+	<div class="cart-drawer-overlay" data-cart-close></div>
+	<div class="cart-drawer-panel">
+		<div class="cart-drawer-header">
+			<h4>Your Cart</h4>
+			<button class="cart-drawer-close" data-cart-close aria-label="Close cart">&times;</button>
+		</div>
+		<div class="cart-drawer-body" data-cart-items>
+			
+		</div>
+		<div class="cart-drawer-footer" data-cart-footer>
+			<div class="cart-drawer-total">
+				<span>Total</span>
+				<span data-cart-total>$0.00</span>
+			</div>
+			<a href="./cart.html" class="site-btn cart-drawer-view-cart">View Cart</a>
+			<a href="./checkout.html" class="site-btn cart-drawer-checkout">Checkout</a>
+		</div>
+	</div>
+</aside>
+
+
+    <main id="main-content" tabindex="-1">
+      
+
+	<!-- Page Add -->
+	<section class="page-add cart-page-add">
+		<div class="container mx-auto px-4">
+			<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+				<div class="lg:col-span-4">
+					<div class="page-breadcrumb">
+						<h2>Cart<span>.</span></h2>
+						<a href="./index.html">Home</a>
+						<a class="active" href="#">Cart</a>
+					</div>
+				</div>
+				<div class="lg:col-span-8">
+					<img src="./assets/add.jpg" alt="">
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Cart Page -->
+	<div class="cart-page">
+		<div class="container mx-auto px-4">
+			<div class="cart-table">
+				<table>
+					<thead>
+						<tr>
+							<th class="product-h">Product</th>
+							<th>Price</th>
+							<th class="quan">Quantity</th>
+							<th>Total</th>
+							<th></th>
+						</tr>
+					</thead>
+					<tbody data-cart-page-items>
+						
+					</tbody>
+				</table>
+			</div>
+
+			<!-- Cart actions -->
+			<div class="cart-btn mt-8">
+				<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+					<div class="lg:col-span-6">
+						<div class="coupon-input flex gap-3">
+							<input type="text" placeholder="Enter coupon code"
+                                                       class="border border-gray-300 px-4 py-2 text-sm flex-1 rounded">
+							<button class="site-btn text-sm px-6 py-2">Apply Coupon</button>
+						</div>
+					</div>
+					<div class="lg:col-span-5 lg:col-start-8 text-right flex justify-end gap-3">
+						<button class="site-btn text-sm px-6 py-2" data-cart-clear>Clear Cart</button>
+						<input type="radio" name="shipping" value="free" checked>
+						Free Shipping
+					</label>
+					<label class="flex items-center gap-3 mb-3 text-sm text-gray-600 cursor-pointer">
+						<input type="radio" name="shipping" value="flat">
+						Flat Rate
+					</label>
+					<label class="flex items-center gap-3 mb-3 text-sm text-gray-600 cursor-pointer">
+						<input type="radio" name="shipping" value="local">
+						Local Pickup
+					</label>
+				</div>
+			</div>
+			<!-- Cart total -->
+			<div class="cart-total text-right">
+				<h5 class="text-lg font-bold text-[#1e1e1e] mb-4">Cart Total</h5>
+				<ul class="list-none text-sm text-gray-600 mb-6 space-y-2">
+					<li class="flex justify-between">
+						<span>Subtotal</span>
+						<span data-cart-page-subtotal>$0.00</span></li>
+					<li class="flex justify-between">
+						<span>Shipping</span>
+						<span>Free</span></li>
+					<li class="flex justify-between font-bold text-[#1e1e1e] text-base">
+						<span>Total</span>
+						<span data-cart-page-total>$0.00</span></li>
+				</ul>
+				<div class="flex gap-4 justify-end">
+					<a href="./checkout.html" class="site-btn">Proceed to Checkout</a>
+				</div>
+				<div class="payment-methods mt-6">
+					<img src="data:image/jpeg;base64,/9j/4QAYRXhpZgAASUkqAAgAAAAAAAAAAAAAAP/sABFEdWNreQABAAQAAABDAAD/4QOEaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLwA8P3hwYWNrZXQgYmVnaW49Iu+7vyIgaWQ9Ilc1TTBNcENlaGlIenJlU3pOVGN6a2M5ZCI/PiA8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJBZG9iZSBYTVAgQ29yZSA1LjUtYzAyMSA3OS4xNTQ5MTEsIDIwMTMvMTAvMjktMTE6NDc6MTYgICAgICAgICI+IDxyZGY6UkRGIHhtbG5zOnJkZj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyI+IDxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIiB4bWxuczpzdFJlZj0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL3NUeXBlL1Jlc291cmNlUmVmIyIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bXBNTTpPcmlnaW5hbERvY3VtZW50SUQ9InhtcC5kaWQ6NTAwNUFFOTY3NDBGRTYxMUIyREZENkI2OUVFQzlGNDQiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6M0Q1QzM0RDNFNkNCMTFFOTk2OTg4MDBEQUJERUZBOTQiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6M0Q1QzM0RDJFNkNCMTFFOTk2OTg4MDBEQUJERUZBOTQiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIChXaW5kb3dzKSI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOjVhMTA3NWFiLTRmOWUtOWM0MS05Y2NjLTkxZTNlMDA1NzRlMiIgc3RSZWY6ZG9jdW1lbnRJRD0iYWRvYmU6ZG9jaWQ6cGhvdG9zaG9wOmVlNjUxZjdiLWFjYzYtNzk0Yi04NzUzLWJlNTY3ZDhmMTI1MiIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/Pv/uAA5BZG9iZQBkwAAAAAH/2wCEAAUDAwMDAwUDAwUHBAQEBwgGBQUGCAkHBwgHBwkLCQoKCgoJCwsMDAwMDAsODg4ODg4UFBQUFBYWFhYWFhYWFhYBBQUFCQgJEQsLERQPDg8UFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFv/AABEIABYAIgMBEQACEQEDEQH/xACWAAADAQEAAAAAAAAAAAAAAAAFBgcIAwEAAgICAwAAAAAAAAAAAAAABQYHCAAEAQIDEAABAwIEAwUHBQEAAAAAAAABAgMEEQUAEgYHITETUWEyUxSBIlJyM0UIQXGRsSOlEQABAgQDBQUFCQEAAAAAAAABAgMAERIEIVEFMUFxIhPwYYEyBpGhwVJysdHhQmKiQ6PTB//aAAwDAQACEQMRAD8A0Vr3WumNvdNw502GifdLg2DGjVoVqCQVuOK40SCeJ5kn+DdhZO3TpSDSlO0/AQtarqTFiwlSk1LUMBnmT3RKY/5B39Mvqy7TbHYYNVMJaW2oJHOjmdRrTtBwxr0BoJ86wc5/CFBn1VcKcA6baqjIJlI8JzgZrH8qroif0dHWODBhjLR2cgyXVmnGgSpCEiv7n+sRxfXzzLhQDhuOYziz3pf0DYXlol96dZ8yBIUK+U4EnjgDuwhz2V3+su4V3b0pq22RrdeZIPo5EcERn1JFS3lWVFC6AkcSFcuBoDltqa1mlRxgf6n/AOfosWy+xztjzAjmT34bR9kU70cf4fufpuZ+h5fy92DVZ/ZPxziLumn+ynwy4RLN3nWLNr3TOoL+wZlmbtqAhhTYdbW62HKoUhRAIq4hR9mD+mBTls420ZOV5yw7Awr6wptm9ZduBNrp7JTxx3eIMK87Ue0ExBEqzyFRWGWmGmG2gh3K24VKdWttYLilJP8AoDz5DHq5a3wQqaqhiTjOfcBt4Sjizv8ATC+2WxQupISZBNJntUo8pHzVCF13UuybHB+05VvZkutJjPONlhT7ayELddC215EKSgpFEg9uEvVHGAsBQmad4M+xiefSmn64plSmlgJ6h8q0Ug0ymRSJgTxHARwsUjReotXaOi7eW5VuvpukN+QltDqQy22ELkIWtbrgdo4lbiFJCcrfumprgKvpKUnpCRnjt7YQ8hOoW9vdKv11NdNQTMpxPMAU0gSBTSJKxqjVtU/9entw0/5xXj/WAG4T+jl6Ljx9wY5btxDSY8lK09YO5aBbITmcrTj4eXiFMbWnpf65LB5sZjdLv3dsI0NWVbG1AuhJGEjvnmnf7uMR2PYtjm5gdf1DcH4oNegIikLI7FL6ZFO8Jw0qf1ApkG0g/V+MI6LXSQqZeWRlTj7ZfCBWtbL+Mt2ui5Fsv0vTrvAOxmIz8uMSAOKSWyQT+tFkV7MRffMsl5VTgCp44GU+6Ql7MItj6W1LXWrFtKLXqs08hUtCVyx81S6p/UkKzh/2Aj7I2i7PR9vpL2odRlklcqan07wZr7wYQ6ltIHxZcyqczTHe0aYB5VzVwP3QG9YXmtutg3TBaYnsSpBE/wBRStXhOQ8Yp3Wk+R9z6viT9Tyvm7/D34NyGf5Ox7YxFlSsv5J+OXH3d8f/2Q==" alt="MasterCard" class="inline-block mr-2">
+					<img src="data:image/jpeg;base64,/9j/4QAYRXhpZgAASUkqAAgAAAAAAAAAAAAAAP/sABFEdWNreQABAAQAAABDAAD/4QOEaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLwA8P3hwYWNrZXQgYmVnaW49Iu+7vyIgaWQ9Ilc1TTBNcENlaGlIenJlU3pOVGN6a2M5ZCI/PiA8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJBZG9iZSBYTVAgQ29yZSA1LjUtYzAyMSA3OS4xNTQ5MTEsIDIwMTMvMTAvMjktMTE6NDc6MTYgICAgICAgICI+IDxyZGY6UkRGIHhtbG5zOnJkZj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyI+IDxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIiB4bWxuczpzdFJlZj0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL3NUeXBlL1Jlc291cmNlUmVmIyIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bXBNTTpPcmlnaW5hbERvY3VtZW50SUQ9InhtcC5kaWQ6NTAwNUFFOTY3NDBGRTYxMUIyREZENkI2OUVFQzlGNDQiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6MUI4MENDMDNFNkNCMTFFOThEMjhGQTZBNEE4RkEwMUYiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6MUI4MENDMDJFNkNCMTFFOThEMjhGQTZBNEE4RkEwMUYiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIChXaW5kb3dzKSI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOjVhMTA3NWFiLTRmOWUtOWM0MS05Y2NjLTkxZTNlMDA1NzRlMiIgc3RSZWY6ZG9jdW1lbnRJRD0iYWRvYmU6ZG9jaWQ6cGhvdG9zaG9wOmVlNjUxZjdiLWFjYzYtNzk0Yi04NzUzLWJlNTY3ZDhmMTI1MiIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/Pv/uAA5BZG9iZQBkwAAAAAH/2wCEAAUDAwMDAwUDAwUHBAQEBwgGBQUGCAkHBwgHBwkLCQoKCgoJCwsMDAwMDAsODg4ODg4UFBQUFBYWFhYWFhYWFhYBBQUFCQgJEQsLERQPDg8UFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFv/AABEIABYAIgMBEQACEQEDEQH/xACNAAADAQEBAAAAAAAAAAAAAAAEBQYAAwgBAAIDAQAAAAAAAAAAAAAAAAIDAAEEBRAAAQMCAgYGBgsAAAAAAAAAAgEDBBEFAAYxEjITFAchUdKTFVVBYXGRYlNScpIzNERUNUUW1hEAAQMDAgQGAwAAAAAAAAAAAQARAiESAzFRgRMEBfBBoTKi0mGxYv/aAAwDAQACEQMRAD8A9UNMZQgWyC/eyiRXZjQKJynAbJ1xRFSopkmstS6fbhxMiSySBAAOyZ/1yxL+Ta+zgL5bo+XHZDOQcnMzAtzqQ25jnSEYjBHSr1Aq6y+7BC8h6sgJxiVpIfZdH7RlaKbbUlmMyb6qjQuKIqailVQUVUrROrFCUzorIgCxaqQeHxPofzHB6V/DfK07Hqwy4+iXaPkkmZ+U0jmPerPMvEkI+XYNlWKjbYtuSjkSyDe03zRi0O6BERwF166KYbj6nlgge50rJ03NkCfaIqQuHL3m5l+LIuDMpEvM+bambPFtrsl+G24xIcVx2QJomoyDGqhEarWlC9GHjNikW8mLvr4dZ5YMsQ71cMztx4KjHkTOadnXHjeMmROFKyJLNXSdegx9Rt6U+oK8Km6ZmQNmibNaolMMh3KIjGLUrdxPkNNG1WbJ2iUpym7mlj/yKOddXoEZkLlfmm0ZkiXnNMlqVGt3HPRGEecfVl6ajLSIKGCII7sD1qLpXA9V1uOUDGA1Z/yzoui7blhlE8hBEbmq7GTD9OqL/QYwfVdX7Jpap9yC1xQC3OOiLLYi4LrKISIKIhIhGi0XT0pXASAfVHGRYURPiN08sd71jt4q0borjst4jdPLHe9Y7eJaN1Ljst4jdPLHe9Y7eJaN1LjsprfzP06/vO+2x+9+R9f4tj4sOYeiS5+S/9k=" alt="PayPal" class="inline-block">
+				</div>
+			</div>
+		</div>
+
+	</div>
+</div>
+
+
+    </main>
+
+    <footer class="footer-section spad">
+	<div class="container mx-auto px-4">
+
+		<!-- Newsletter -->
+		<div class="newslatter-form mb-16">
+			<form action="#" novalidate>
+				<input type="email" name="email" placeholder="Your email address" autocomplete="email">
+				<button type="submit">Subscribe to our newsletter</button>
+			</form>
+		</div>
+
+		<!-- Footer widgets -->
+		<div class="footer-widget">
+			<div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+				
+				<div class="single-footer-widget">
+					<h4>
+						About Us
+						
+					</h4>
+					<ul>
+						
+						<li><a href="#">About Us</a></li>
+						
+						<li><a href="#">Community</a></li>
+						
+						<li><a href="#">Jobs</a></li>
+						
+						<li><a href="#">Shipping</a></li>
+						
+						<li><a href="#">Contact Us</a></li>
+						
+					</ul>
+				</div>
+				
+				<div class="single-footer-widget">
+					<h4>
+						Customer Care
+						
+					</h4>
+					<ul>
+						
+						<li><a href="#">Search</a></li>
+						
+						<li><a href="#">Privacy Policy</a></li>
+						
+						<li><a href="#">Lookbook</a></li>
+						
+						<li><a href="#">Shipping &amp; Delivery</a></li>
+						
+						<li><a href="#">Gallery</a></li>
+						
+					</ul>
+				</div>
+				
+				<div class="single-footer-widget">
+					<h4>
+						Our Services
+						
+					</h4>
+					<ul>
+						
+						<li><a href="#">Free Shipping</a></li>
+						
+						<li><a href="#">Free Returns</a></li>
+						
+						<li><a href="#">Our Franchising</a></li>
+						
+						<li><a href="#">Terms &amp; Conditions</a></li>
+						
+						<li><a href="#">Privacy Policy</a></li>
+						
+					</ul>
+				</div>
+				
+				<div class="single-footer-widget">
+					<h4>
+						Information
+						
+					</h4>
+					<ul>
+						
+						<li><a href="#">Payment Methods</a></li>
+						
+						<li><a href="#">Times and Shipping Costs</a></li>
+						
+						<li><a href="#">Product Returns</a></li>
+						
+						<li><a href="#">Shipping Methods</a></li>
+						
+						<li><a href="#">Product Conformity</a></li>
+						
+					</ul>
+				</div>
+				
+			</div>
+		</div>
+
+	</div>
+
+	<!-- Social bar -->
+	<div class="social-links-warp">
+		<div class="container mx-auto px-4">
+			<div class="social-links text-center">
+				
+				<a href="#" class="instagram" aria-label="Instagram">
+					<i class="fa fa-instagram" aria-hidden="true"></i>
+					<span>Instagram</span>
+				</a>
+				
+				<a href="#" class="pinterest" aria-label="Pinterest">
+					<i class="fa fa-pinterest" aria-hidden="true"></i>
+					<span>Pinterest</span>
+				</a>
+				
+				<a href="#" class="facebook" aria-label="Facebook">
+					<i class="fa fa-facebook" aria-hidden="true"></i>
+					<span>Facebook</span>
+				</a>
+				
+				<a href="#" class="twitter" aria-label="Twitter">
+					<i class="fa fa-twitter" aria-hidden="true"></i>
+					<span>Twitter</span>
+				</a>
+				
+				<a href="#" class="youtube" aria-label="YouTube">
+					<i class="fa fa-youtube" aria-hidden="true"></i>
+					<span>YouTube</span>
+				</a>
+				
+				<a href="#" class="tumblr" aria-label="Tumblr">
+					<i class="fa fa-tumblr" aria-hidden="true"></i>
+					<span>Tumblr</span>
+				</a>
+				
+			</div>
+		</div>
+	</div>
+
+	<!-- Copyright -->
+	<div class="container mx-auto px-4 text-center py-6">
+		<p class="text-[#535353] text-sm">&copy; 2026 Seema. All rights reserved.</p>
+	</div>
+</footer>
+
+
+    
+  </body>
+</html>

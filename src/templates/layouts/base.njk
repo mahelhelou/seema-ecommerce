@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default('en') }}" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{{ description | default(site.description) | default('Seema') }}">
+    <title>{{ title | default(site.name) | default('Seema') }}</title>
+
+    {# Google Fonts #}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+
+    {# Tailwind / project styles #}
+    <link rel="stylesheet" href="/styles/input.css">
+
+    {% block head %}{% endblock %}
+  </head>
+  <body class="antialiased text-gray-900 bg-white">
+
+    {# Skip-nav for accessibility #}
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-black focus:text-white focus:rounded">
+      Skip to main content
+    </a>
+
+    {% include "../partials/header.njk" %}
+
+    <main id="main-content" tabindex="-1">
+      {% block content %}{% endblock %}
+    </main>
+
+    {% include "../partials/footer.njk" %}
+
+    {% block scripts %}{% endblock %}
+    <script type="module" src="/scripts/app.js"></script>
+  </body>
+</html>

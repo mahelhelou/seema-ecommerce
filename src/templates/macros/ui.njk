@@ -1,0 +1,44 @@
+{# ── UI macros ────────────────────────────────────────────────────────────── #}
+{#
+  productCard  — renders a single product card
+  sectionTitle — centred heading with optional subtitle
+  badge        — small coloured pill (new / sale / popular)
+#}
+
+{% macro productCard(product) %}
+  <div class="group relative bg-white">
+    <figure class="relative overflow-hidden aspect-[3/4]">
+      <a href="{{ product.href | default('#') }}">
+        <img src="{{ product.image }}" alt="{{ product.name }}"
+             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+      </a>
+      {% if product.badge %}
+        {{ badge(product.badge) }}
+      {% endif %}
+    </figure>
+    <div class="pt-3 pb-5">
+      <h6 class="text-sm font-medium text-gray-900">{{ product.name }}</h6>
+      <p class="text-sm text-gray-500 mt-0.5">{{ product.price }}</p>
+    </div>
+  </div>
+{% endmacro %}
+
+{% macro sectionTitle(heading, sub="") %}
+  <div class="text-center mb-10">
+    <h2 class="text-3xl md:text-4xl font-bold tracking-tight">{{ heading }}</h2>
+    {% if sub %}
+      <p class="mt-2 text-gray-500 text-sm">{{ sub }}</p>
+    {% endif %}
+  </div>
+{% endmacro %}
+
+{% macro badge(type) %}
+  {% set colours = {
+    "new":     "bg-black text-white",
+    "sale":    "bg-red-600 text-white",
+    "popular": "bg-amber-500 text-white"
+  } %}
+  <span class="absolute top-3 left-3 text-[10px] font-semibold uppercase tracking-widest px-2 py-0.5 {{ colours[type] | default('bg-gray-700 text-white') }}">
+    {{ type }}
+  </span>
+{% endmacro %}

@@ -1,0 +1,30 @@
+{
+	"name": "seema",
+	"version": "1.0.0",
+	"description": "Seema ecommerce frontend — Tailwind v4 + ES6 + Nunjucks",
+	"main": "index.js",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"view": "vite preview"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "module",
+	"devDependencies": {
+		"@tailwindcss/nesting": "^0.0.0-insiders.565cd3e",
+		"@tailwindcss/postcss": "^4.1.18",
+		"@tailwindcss/vite": "^4.1.18",
+		"@vituum/vite-plugin-nunjucks": "^1.1.0",
+		"glob": "^13.0.5",
+		"nunjucks": "^3.2.4",
+		"tailwindcss": "^4.1.17",
+		"vite": "^7.2.7",
+		"vite-plugin-nunjucks": "^0.2.0",
+		"vite-plugin-static-copy": "^3.2.0"
+	},
+	"dependencies": {
+		"swiper": "^12.1.1"
+	}
+}

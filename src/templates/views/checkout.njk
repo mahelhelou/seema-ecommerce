@@ -1,0 +1,161 @@
+{% extends "../layouts/base.njk" %}
+{% set activePage = "checkout" %}
+{% set pageTitle = "Checkout" %}
+
+{% block content %}
+
+	<!-- Page Add -->
+	<section class="page-add">
+		<div class="container mx-auto px-4">
+			<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+				<div class="lg:col-span-4">
+					<div class="page-breadcrumb">
+						<h2>Checkout<span>.</span></h2>
+					</div>
+				</div>
+				<div class="lg:col-span-8">
+					<img src="/assets/images/add.jpg" alt="">
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Checkout Form -->
+	<section class="cart-total-page spad">
+		<div class="container mx-auto px-4">
+			<form action="#" class="checkout-form">
+				<div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+					<!-- Left: info fields -->
+					<div class="lg:col-span-8">
+						<h3 class="text-2xl font-bold text-[#1e1e1e] mb-8">Your Information</h3>
+
+						<div class="grid grid-cols-1 gap-4 mb-4">
+							<div class="flex flex-col sm:flex-row gap-4">
+								<div class="sm:w-1/4">
+									<p class="text-sm font-semibold text-[#1e1e1e]">Name *</p>
+								</div>
+								<div class="sm:w-3/4 flex gap-4">
+									<input type="text" placeholder="First Name"
+								       class="flex-1 border-b border-gray-300 pb-2 text-sm focus:border-[#1e1e1e] outline-none">
+									<input type="text" placeholder="Last Name"
+								       class="flex-1 border-b border-gray-300 pb-2 text-sm focus:border-[#1e1e1e] outline-none">
+								</div>
+							</div>
+						</div>
+
+						<div class="flex flex-col sm:flex-row gap-4 mb-4">
+							<div class="sm:w-1/4">
+								<p class="text-sm font-semibold text-[#1e1e1e]">Street Address *</p>
+							</div>
+							<div class="sm:w-3/4 flex flex-col gap-3">
+								<input type="text" placeholder="Address line 1"
+							       class="border-b border-gray-300 pb-2 text-sm focus:border-[#1e1e1e] outline-none">
+								<input type="text" placeholder="Address line 2"
+							       class="border-b border-gray-300 pb-2 text-sm focus:border-[#1e1e1e] outline-none">
+							</div>
+						</div>
+
+						<div class="flex flex-col sm:flex-row gap-4 mb-4">
+							<div class="sm:w-1/4">
+								<p class="text-sm font-semibold text-[#1e1e1e]">Country *</p>
+							</div>
+							<div class="sm:w-3/4">
+								<select class="border-b border-gray-300 pb-2 text-sm w-full focus:border-[#1e1e1e] outline-none">
+									<option>USA</option>
+									<option>UK</option>
+									<option>Canada</option>
+								</select>
+							</div>
+						</div>
+
+						<div class="flex flex-col sm:flex-row gap-4 mb-4">
+							<div class="sm:w-1/4">
+								<p class="text-sm font-semibold text-[#1e1e1e]">City *</p>
+							</div>
+							<div class="sm:w-3/4">
+								<input type="text" placeholder="City"
+							       class="border-b border-gray-300 pb-2 text-sm w-full focus:border-[#1e1e1e] outline-none">
+							</div>
+						</div>
+
+						<div class="flex flex-col sm:flex-row gap-4 mb-4">
+							<div class="sm:w-1/4">
+								<p class="text-sm font-semibold text-[#1e1e1e]">Zip Code *</p>
+							</div>
+							<div class="sm:w-3/4">
+								<input type="text" placeholder="Zip"
+							       class="border-b border-gray-300 pb-2 text-sm w-full focus:border-[#1e1e1e] outline-none">
+							</div>
+						</div>
+
+						<div class="flex flex-col sm:flex-row gap-4 mb-4">
+							<div class="sm:w-1/4">
+								<p class="text-sm font-semibold text-[#1e1e1e]">Phone *</p>
+							</div>
+							<div class="sm:w-3/4">
+								<input type="tel" placeholder="+1 (000) 000-0000"
+							       class="border-b border-gray-300 pb-2 text-sm w-full focus:border-[#1e1e1e] outline-none">
+							</div>
+						</div>
+
+						<div class="flex flex-col sm:flex-row gap-4 mb-8">
+							<div class="sm:w-1/4">
+								<p class="text-sm font-semibold text-[#1e1e1e]">E-mail *</p>
+							</div>
+							<div class="sm:w-3/4">
+								<input type="email" placeholder="your@email.com"
+							       class="border-b border-gray-300 pb-2 text-sm w-full focus:border-[#1e1e1e] outline-none">
+							</div>
+						</div>
+					</div>
+
+					<!-- Right: order summary + payment -->
+					<div class="lg:col-span-4">
+						<h3 class="text-2xl font-bold text-[#1e1e1e] mb-8">Your Order</h3>
+						<ul data-checkout-order class="text-sm text-gray-600 border border-gray-200 rounded mb-6">
+							<li class="flex justify-between px-4 py-3 border-b border-gray-100 font-semibold text-[#1e1e1e]">
+								<span>Product</span>
+								<span>Total</span>
+							</li>
+							<li class="flex justify-between px-4 py-3 border-b border-gray-100">
+								<span>Blue Dotted Shirt × 1</span>
+								<span>$29.00</span>
+							</li>
+							<li class="flex justify-between px-4 py-3 border-b border-gray-100">
+								<span>Shipping</span>
+								<span>Free</span>
+							</li>
+							<li class="flex justify-between px-4 py-3 font-bold text-[#1e1e1e]">
+								<span>Total</span>
+								<span>$29.00</span>
+							</li>
+						</ul>
+
+						<h5 class="font-bold text-[#1e1e1e] mb-4">Payment Method</h5>
+						<div class="flex flex-col gap-3 mb-8">
+							<label class="flex items-center gap-3 text-sm cursor-pointer">
+								<input type="radio" name="payment" value="bank" checked>
+							Direct Bank Transfer
+						</label>
+							<label class="flex items-center gap-3 text-sm cursor-pointer">
+								<input type="radio" name="payment" value="check">
+							Check Payments
+						</label>
+							<label class="flex items-center gap-3 text-sm cursor-pointer">
+								<input type="radio" name="payment" value="cash">
+							Cash on Delivery
+						</label>
+							<label class="flex items-center gap-3 text-sm cursor-pointer">
+								<input type="radio" name="payment" value="paypal">
+							PayPal
+						</label>
+						</div>
+
+						<button type="submit" class="site-btn w-full text-center">Place Order</button>
+					</div>
+				</div>
+			</form>
+		</div>
+	</section>
+
+{% endblock %}

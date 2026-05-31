@@ -1,0 +1,128 @@
+{% extends "../layouts/base.njk" %}
+{% from "../macros/button.njk" import btn %}
+
+{# ──────────────────────────────────────────────────────────────────────────
+   page.njk — General-purpose content page layout.
+
+   Variables (set in the extending template at the top, outside any block):
+     pageTitle            {string}  Hero h2 + <title> prefix. Default: "Page Title"
+     breadcrumbParent     {string}  Optional mid-level breadcrumb label
+     breadcrumbParentHref {string}  href for the breadcrumbParent link
+     activePage           {string}  Key to highlight in the site nav
+
+   Blocks available to override:
+     pageHero      — full hero interior (heading + breadcrumb nav)
+     pageContent   — main body content (replaces the demo text below)
+
+   Typical usage: create e.g. src/templates/views/terms.njk that extends
+   ../layouts/base.njk, sets pageTitle, and copies the hero + content
+   wrapper sections from this file — replacing the pageContent block.
+
+────────────────────────────────────────────────────────────────────────── #}
+
+{% set _pt = pageTitle | default("Page Title") %}
+{% set activePage = activePage | default("") %}
+{% set title = _pt ~ (site.titleSuffix | default(" | Seema")) %}
+
+{% block content %}
+
+	{# ── Hero / breadcrumb banner ───────────────────────────────────────── #}
+	<section class="page-add">
+		<div class="container mx-auto px-4">
+			{% block pageHero %}
+				<div class="page-breadcrumb">
+					<h2>{{ _pt }}
+						<span>.</span></h2>
+					<nav class="mt-3" aria-label="Breadcrumb">
+						<a href="./index.html">Home</a>
+						{% if breadcrumbParent %}
+							<a href="{{ breadcrumbParentHref | default('#') }}">{{ breadcrumbParent }}</a>
+						{% endif %}
+						<a class="active" href="#">{{ _pt }}</a>
+					</nav>
+				</div>
+			{% endblock %}
+		</div>
+	</section>
+
+	{# ── Content ───────────────────────────────────────────────────────────── #}
+	<section class="spad">
+		<div class="container mx-auto px-4">
+			<div class="max-w-3xl mx-auto">
+				<article class="page-prose">
+
+					{% block pageContent %}
+						{# ── Demo / placeholder content ─────────────────────────────
+               Replace everything inside this block in child templates.
+            ─────────────────────────────────────────────────────────────── #}
+
+						<p class="page-prose-lead">
+              This is a general-purpose content page template. It follows the {{ site.name }} theme
+              design system and can be used as a starting point for pages such as Terms &amp; Conditions,
+              Privacy Policy, FAQ, and any other editorial or long-form content.
+            </p>
+
+						<h2>How to use this template</h2>
+						<p>
+              Duplicate this file into <code>src/templates/views/</code>, update the
+              <code>pageTitle</code> variable at the top, create a matching <code>src/YOUR-PAGE.html</code>
+              entry file, and replace the content inside the <code>pageContent</code> block with your own copy.
+            </p>
+						<ul>
+							<li>Set <code>pageTitle</code> to customise the hero heading and document <code>&lt;title&gt;</code>
+							</li>
+							<li>Set <code>activePage</code> to highlight the correct nav link</li>
+							<li>Set <code>breadcrumbParent</code> (+ <code>breadcrumbParentHref</code>) for nested breadcrumbs</li>
+							<li>Override {% raw %}
+									<code>
+										{% block pageContent %}…{% endblock %}
+									</code>
+								{% endraw %} with your HTML</li>
+							<li>Override {% raw %}
+									<code>
+										{% block pageHero %}…{% endblock %}
+									</code>
+								{% endraw %} to swap the entire banner</li>
+						</ul>
+
+						<hr>
+
+						<h2>Typography &amp; prose styles</h2>
+						<p>
+              All content inside <code>.page-prose</code> is automatically styled for readability:
+              comfortable line-height, scaled headings, spaced paragraphs, and consistent link decoration.
+              Custom styles live in <code>src/styles/input.css</code> under <code>@layer components</code>.
+            </p>
+
+						<h3>Blockquotes</h3>
+						<blockquote>
+              Good design is as little design as possible. Less, but better — because it concentrates
+              on the essential aspects, and products are not burdened with non-essentials.
+              <cite>— Dieter Rams</cite>
+						</blockquote>
+
+						<h3>Ordered lists</h3>
+						<ol>
+							<li>Define your page title with the <code>pageTitle</code> variable</li>
+							<li>Set <code>activePage</code> so the nav highlights correctly</li>
+							<li>Fill the <code>pageContent</code> block with your text</li>
+							<li>Remove this demo content entirely</li>
+						</ol>
+
+						<hr>
+
+						<h2>Design tokens</h2>
+						<p>
+              The page inherits the shared site header and footer, Google Fonts (Montserrat + Amatic SC),
+              and global Tailwind utility classes. For questions or customisation, visit the
+              <a href="./contact.html">contact page</a>.
+            </p>
+
+					{% endblock %}
+
+				</article>
+			</div>
+		</div>
+	</section>
+
+{% endblock %}

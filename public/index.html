@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Seema — Your online store">
+    <title>Seema</title>
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+
+    
+
+    
+    <script type="module" crossorigin src="./assets/app_2026_05_25_13_4913.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main_2026_05_25_13_49.css">
+  </head>
+  <body class="antialiased text-gray-900 bg-white">
+
+    
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-black focus:text-white focus:rounded">
+      Skip to main content
+    </a>
+
+    
+<div class="search-model" data-search-overlay>
+	<div class="search-model-inner">
+		<button class="search-close-switch" data-search-close aria-label="Close search">&times;</button>
+		<form class="search-model-form" role="search">
+			<label for="search-input" class="sr-only">Search</label>
+			<input type="search" id="search-input" name="q" placeholder="What are you looking for?" autocomplete="off">
+			<span class="search-model-hint">Press Enter to search &nbsp;&middot;&nbsp; Esc to close</span>
+		</form>
+	</div>
+</div>
+
+
+<div id="preloder">
+	<div class="loader"></div>
+</div>
+<script>
+	document.addEventListener('DOMContentLoaded', function () {
+		var el = document.getElementById('preloder')
+		if (el) {
+			el.style.transition = 'opacity 0.35s'
+			el.style.opacity = '0'
+			setTimeout(function () {
+				el.style.display = 'none'
+			}, 400)
+		}
+	})
+</script>
+
+
+<div class="announcement-bar" data-announcement-bar role="alert">
+	<p class="announcement-text">
+		&#127881; Summer Sale &mdash; <strong>30% off</strong> on all dresses. Use code: <strong>30OFF</strong> &nbsp;&bull;&nbsp; Free shipping on orders over $30
+	</p>
+	<button class="announcement-close" data-announcement-close aria-label="Dismiss announcement">&times;</button>
+</div>
+
+
+<div class="sticky top-0 z-[200] bg-white">
+	<header class="header-section site-header" data-header>
+		<div class="container-fluid px-[45px]">
+			<div class="inner-header flex items-center justify-between py-5">
+				<!-- Left: Logo -->
+				<div class="logo">
+					<a href="./index.html" class="brand-logo-text">Seema</a>
+				</div>
+
+				<!-- Center: Main Menu -->
+				<nav class="main-menu hidden lg:block" aria-label="Main navigation">
+					<ul class="flex items-center gap-10">
+						
+							<li class="relative">
+								<a href="./index.html" class="uppercase font-bold text-sm tracking-wide transition pb-1 text-black border-b-2 border-black">
+									Home
+								</a>
+							</li>
+						
+							<li class="relative">
+								<a href="./shop.html" class="uppercase font-bold text-sm tracking-wide transition pb-1 text-gray-600 hover:text-black">
+									Shop
+								</a>
+							</li>
+						
+							<li class="relative">
+								<a href="./about.html" class="uppercase font-bold text-sm tracking-wide transition pb-1 text-gray-600 hover:text-black">
+									About
+								</a>
+							</li>
+						
+							<li class="relative">
+								<a href="./contact.html" class="uppercase font-bold text-sm tracking-wide transition pb-1 text-gray-600 hover:text-black">
+									Contact
+								</a>
+							</li>
+						
+					</ul>
+				</nav>
+
+				<!-- Right: User Access & Icons -->
+				<div class="header-right-wrapper flex items-center gap-8">
+					<div class="user-access hidden lg:flex items-center gap-4 text-sm font-bold uppercase text-gray-900">
+						<a href="./register.html" class="hover:text-gray-500 transition">Register</a>
+						<a href="./signin.html" class="in hover:text-gray-500 transition border-l border-gray-300 pl-4">Sign in</a>
+					</div>
+
+					<div class="header-right flex items-center gap-4">
+						<button class="header-icon-btn" data-search-toggle aria-label="Search">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+						</button>
+						<a href="#" class="header-icon-btn hidden sm:block" aria-label="Account">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+						</a>
+						<button class="cart-icon-btn" data-cart-toggle aria-label="Open cart" aria-expanded="false">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+							<span class="cart-badge" data-cart-count>0</span>
+						</button>
+					</div>
+
+					<button data-menu-toggle class="lg:hidden p-1 ml-2" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+						<span class="block w-6 h-0.5 bg-[#1e1e1e] mb-1.5"></span>
+						<span class="block w-6 h-0.5 bg-[#1e1e1e] mb-1.5"></span>
+						<span class="block w-6 h-0.5 bg-[#1e1e1e]"></span>
+					</button>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	
+	<nav id="mobile-nav" data-mobile-nav
+     class="lg:hidden overflow-hidden max-h-0 transition-all duration-300 bg-white border-t border-gray-200 [&.is-open]:max-h-96"
+     aria-label="Mobile navigation">
+		<ul class="px-10 py-4 flex flex-col gap-3">
+			
+				<li>
+					<a href="./index.html"
+			   class="block text-sm font-medium uppercase tracking-wide text-[#1e1e1e] hover:opacity-70
+			          font-bold">
+						Home
+					</a>
+				</li>
+			
+				<li>
+					<a href="./shop.html"
+			   class="block text-sm font-medium uppercase tracking-wide text-[#1e1e1e] hover:opacity-70
+			          ">
+						Shop
+					</a>
+				</li>
+			
+				<li>
+					<a href="./about.html"
+			   class="block text-sm font-medium uppercase tracking-wide text-[#1e1e1e] hover:opacity-70
+			          ">
+						About
+					</a>
+				</li>
+			
+				<li>
+					<a href="./contact.html"
+			   class="block text-sm font-medium uppercase tracking-wide text-[#1e1e1e] hover:opacity-70
+			          ">
+						Contact
+					</a>
+				</li>
+			
+		</ul>
+	</nav>
+</div>
+
+
+<aside class="cart-drawer" data-cart-drawer aria-label="Shopping cart" aria-hidden="true">
+	<div class="cart-drawer-overlay" data-cart-close></div>
+	<div class="cart-drawer-panel">
+		<div class="cart-drawer-header">
+			<h4>Your Cart</h4>
+			<button class="cart-drawer-close" data-cart-close aria-label="Close cart">&times;</button>
+		</div>
+		<div class="cart-drawer-body" data-cart-items>
+			
+		</div>
+		<div class="cart-drawer-footer" data-cart-footer>
+			<div class="cart-drawer-total">
+				<span>Total</span>
+				<span data-cart-total>$0.00</span>
+			</div>
+			<a href="./cart.html" class="site-btn cart-drawer-view-cart">View Cart</a>
+			<a href="./checkout.html" class="site-btn cart-drawer-checkout">Checkout</a>
+		</div>
+	</div>
+</aside>
+
+
+    <main id="main-content" tabindex="-1">
+      
+
+	<!-- Hero Slider -->
+	<section class="hero-slider">
+		<div class="swiper" data-slider data-slider-loop="true" data-slider-autoplay="5000">
+			<div class="swiper-wrapper">
+				<div class="swiper-slide">
+					<div class="single-slider-item set-bg" style="background-image:url('./assets/slider-1.jpg')">
+						<div class="container mx-auto text-center">
+							<h1>2026</h1>
+							<h2>Lookbook.</h2>
+							<a href="#" class="primary-btn">See More</a>
+						</div>
+					</div>
+				</div>
+				<div class="swiper-slide">
+					<div class="single-slider-item set-bg" style="background-image:url('./assets/slider-2.jpg')">
+						<div class="container mx-auto text-center">
+							<h1>2026</h1>
+							<h2>Lookbook.</h2>
+							<a href="#" class="primary-btn">See More</a>
+						</div>
+					</div>
+				</div>
+				<div class="swiper-slide">
+					<div class="single-slider-item set-bg" style="background-image:url('./assets/slider-3.jpg')">
+						<div class="container mx-auto text-center">
+							<h1>2026</h1>
+							<h2>Lookbook.</h2>
+							<a href="#" class="primary-btn">See More</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="swiper-button-prev"></div>
+			<div class="swiper-button-next"></div>
+			<div class="swiper-pagination"></div>
+		</div>
+	</section>
+
+	<!-- Features Section -->
+	<section class="features-section spad">
+		<div class="features-strip">
+			<div class="container mx-auto px-4">
+				<div class="features-strip__grid">
+
+					<div class="feature-item">
+						<div class="feature-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true"><rect x="1" y="4" width="14" height="12" rx="1.5"/><path d="M15 8h3.5l2.5 3.5V16H15V8z"/><circle cx="5.5" cy="19" r="2"/><circle cx="18.5" cy="19" r="2"/></svg>
+						</div>
+						<div class="feature-body">
+							<h5>Free Shipping</h5>
+							<p>On all orders over $50</p>
+						</div>
+					</div>
+
+					<span class="feature-divider" aria-hidden="true"></span>
+
+					<div class="feature-item">
+						<div class="feature-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true"><path d="M12 2 3 7v6c0 4.97 3.87 9.63 9 10.93C17.13 22.63 21 17.97 21 13V7z"/><polyline points="9 12 11 14 15 10"/></svg>
+						</div>
+						<div class="feature-body">
+							<h5>Money-Back Guarantee</h5>
+							<p>30-day hassle-free returns</p>
+						</div>
+					</div>
+
+					<span class="feature-divider" aria-hidden="true"></span>
+
+					<div class="feature-item">
+						<div class="feature-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+						</div>
+						<div class="feature-body">
+							<h5>24/7 Support</h5>
+							<p>We're here whenever you need us</p>
+						</div>
+					</div>
+
+				</div>
+			</div>
+		</div>
+
+		<!-- Feature Boxes -->
+		<div class="features-box">
+			<div class="container mx-auto px-4">
+				<div class="grid grid-cols-1 lg:grid-cols-2 gap-0">
+					<div>
+						<div class="single-box-item first-box">
+							<img src="./assets/f-box-1.jpg" alt="">
+							<div class="box-text">
+								<span class="trend-year">2026 Party</span>
+								<h2>Jewelry</h2>
+								<span class="trend-alert">Trend Alert</span>
+								<a href="#" class="primary-btn">See More</a>
+							</div>
+						</div>
+						<div class="single-box-item second-box">
+							<img src="./assets/f-box-2.jpg" alt="">
+							<div class="box-text">
+								<span class="trend-year">2026 Trend</span>
+								<h2>Footwear</h2>
+								<span class="trend-alert">Bold &amp; Black</span>
+							</div>
+						</div>
+					</div>
+					<div>
+						<div class="single-box-item large-box">
+							<img src="./assets/f-box-3.jpg" alt="">
+							<div class="box-text">
+								<span class="trend-year">2026 Party</span>
+								<h2>Collection</h2>
+								<div class="trend-alert">Trend Alert</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Latest Products -->
+	<section class="latest-products spad">
+		<div class="container mx-auto px-4">
+			<div class="product-filter text-center mb-10">
+				<div class="section-title mb-4">
+					<h2>Latest Products</h2>
+				</div>
+				<ul class="product-controls" data-tabs>
+					<li class="active" data-tab-trigger data-filter="*">All</li>
+					<li data-tab-trigger data-filter=".dresses">Dresses</li>
+					<li data-tab-trigger data-filter=".bags">Bags</li>
+					<li data-tab-trigger data-filter=".shoes">Shoes</li>
+					<li data-tab-trigger data-filter=".accesories">Accesories</li>
+				</ul>
+			</div>
+			<div class="grid grid-cols-2 lg:grid-cols-4 gap-6" id="product-list">
+				<div class="mix all dresses bags">
+					<div class="single-product-item">
+						<figure>
+							<a href="./product.html"><img src="./assets/img-1.jpg" alt="Green Dress with details"></a>
+							<div class="p-status">new</div>
+							<div class="discount-badge">35% OFF</div>
+						</figure>
+						<div class="product-text">
+							<h6>Green Dress with details</h6>
+							<div class="price-wrap">
+								<span class="price-sale">$22.90</span>
+								<span class="price-original">$35.00</span>
+							</div>
+						</div>
+						<div class="product-card-actions">
+							<button class="add-to-cart-btn" data-add-to-cart
+						        data-product-id="1" data-product-price="22.90"
+						        data-product-name="Green Dress with details"
+						        data-product-img="/assets/images/products/img-1.jpg">
+							Add to Cart
+						</button>
+						</div>
+					</div>
+				</div>
+				<div class="mix all dresses bags">
+					<div class="single-product-item">
+						<figure>
+							<a href="./product.html"><img src="./assets/img-2.jpg" alt="Yellow Maxi Dress"></a>
+							<div class="p-status sale">sale</div>
+							<div class="discount-badge">35% OFF</div>
+						</figure>
+						<div class="product-text">
+							<h6>Yellow Maxi Dress</h6>
+							<div class="price-wrap">
+								<span class="price-sale">$25.90</span>
+								<span class="price-original">$39.90</span>
+							</div>
+						</div>
+						<div class="product-card-actions">
+							<button class="add-to-cart-btn" data-add-to-cart
+						        data-product-id="2" data-product-price="25.90"
+						        data-product-name="Yellow Maxi Dress"
+						        data-product-img="/assets/images/products/img-2.jpg">
+							Add to Cart
+						</button>
+						</div>
+					</div>
+				</div>
+				<div class="mix all shoes accesories">
+					<div class="single-product-item">
+						<figure>
+							<a href="./product.html"><img src="./assets/img-3.jpg" alt="One piece bodysuit"></a>
+							<div class="p-status">new</div>
+							<div class="discount-badge">35% OFF</div>
+						</figure>
+						<div class="product-text">
+							<h6>One piece bodysuit</h6>
+							<div class="price-wrap">
+								<span class="price-sale">$19.90</span>
+								<span class="price-original">$30.90</span>
+							</div>
+						</div>
+						<div class="product-card-actions">
+							<button class="add-to-cart-btn" data-add-to-cart
+						        data-product-id="3" data-product-price="19.90"
+						        data-product-name="One piece bodysuit"
+						        data-product-img="/assets/images/products/img-3.jpg">
+							Add to Cart
+						</button>
+						</div>
+					</div>
+				</div>
+				<div class="mix all shoes accesories">
+					<div class="single-product-item">
+						<figure>
+							<a href="./product.html"><img src="./assets/img-4.jpg" alt="Blue Dress with details"></a>
+							<div class="p-status popular">popular</div>
+							<div class="discount-badge">35% OFF</div>
+						</figure>
+						<div class="product-text">
+							<h6>Blue Dress with details</h6>
+							<div class="price-wrap">
+								<span class="price-sale">$35.50</span>
+								<span class="price-original">$54.90</span>
+							</div>
+						</div>
+						<div class="product-card-actions">
+							<button class="add-to-cart-btn" data-add-to-cart
+						        data-product-id="4" data-product-price="35.50"
+						        data-product-name="Blue Dress with details"
+						        data-product-img="/assets/images/products/img-4.jpg">
+							Add to Cart
+						</button>
+						</div>
+					</div>
+				</div>
+				<div class="mix all dresses shoes">
+					<div class="single-product-item">
+						<figure>
+							<a href="./product.html"><img src="./assets/img-5.jpg" alt="Green Dress with details"></a>
+							<div class="p-status">new</div>
+							<div class="discount-badge">35% OFF</div>
+						</figure>
+						<div class="product-text">
+							<h6>Green Dress with details</h6>
+							<div class="price-wrap">
+								<span class="price-sale">$22.90</span>
+								<span class="price-original">$35.00</span>
+							</div>
+						</div>
+						<div class="product-card-actions">
+							<button class="add-to-cart-btn" data-add-to-cart
+						        data-product-id="5" data-product-price="22.90"
+						        data-product-name="Green Dress with details"
+						        data-product-img="/assets/images/products/img-5.jpg">
+							Add to Cart
+						</button>
+						</div>
+					</div>
+				</div>
+				<div class="mix all accesories bags">
+					<div class="single-product-item">
+						<figure>
+							<a href="./product.html"><img src="./assets/img-6.jpg" alt="Yellow Maxi Dress"></a>
+							<div class="p-status sale">sale</div>
+							<div class="discount-badge">35% OFF</div>
+						</figure>
+						<div class="product-text">
+							<h6>Yellow Maxi Dress</h6>
+							<div class="price-wrap">
+								<span class="price-sale">$25.90</span>
+								<span class="price-original">$39.90</span>
+							</div>
+						</div>
+						<div class="product-card-actions">
+							<button class="add-to-cart-btn" data-add-to-cart
+						        data-product-id="6" data-product-price="25.90"
+						        data-product-name="Yellow Maxi Dress"
+						        data-product-img="/assets/images/products/img-6.jpg">
+							Add to Cart
+						</button>
+						</div>
+					</div>
+				</div>
+				<div class="mix all dresses bags">
+					<div class="single-product-item">
+						<figure>
+							<a href="./product.html"><img src="./assets/img-7.jpg" alt="One piece bodysuit"></a>
+							<div class="discount-badge">35% OFF</div>
+						</figure>
+						<div class="product-text">
+							<h6>One piece bodysuit</h6>
+							<div class="price-wrap">
+								<span class="price-sale">$19.90</span>
+								<span class="price-original">$30.90</span>
+							</div>
+						</div>
+						<div class="product-card-actions">
+							<button class="add-to-cart-btn" data-add-to-cart
+						        data-product-id="7" data-product-price="19.90"
+						        data-product-name="One piece bodysuit"
+						        data-product-img="/assets/images/products/img-7.jpg">
+							Add to Cart
+						</button>
+						</div>
+					</div>
+				</div>
+				<div class="mix all accesories bags">
+					<div class="single-product-item">
+						<figure>
+							<a href="./product.html"><img src="./assets/img-8.jpg" alt="Blue Dress with details"></a>
+							<div class="p-status popular">popular</div>
+							<div class="discount-badge">35% OFF</div>
+						</figure>
+						<div class="product-text">
+							<h6>Blue Dress with details</h6>
+							<div class="price-wrap">
+								<span class="price-sale">$35.50</span>
+								<span class="price-original">$54.90</span>
+							</div>
+						</div>
+						<div class="product-card-actions">
+							<button class="add-to-cart-btn" data-add-to-cart
+						        data-product-id="8" data-product-price="35.50"
+						        data-product-name="Blue Dress with details"
+						        data-product-img="/assets/images/products/img-8.jpg">
+							Add to Cart
+						</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Lookbook Section -->
+	<section class="lookbok-section">
+		<div class="container-fluid px-0">
+			<div class="grid grid-cols-1 lg:grid-cols-12">
+				<div class="lg:col-span-4 lg:col-start-2">
+					<div class="lookbok-left">
+						<div class="section-title">
+							<h2>2026
+								<br>#lookbook</h2>
+						</div>
+						<p>Fusce urna quam, euismod sit amet mollis quis, vestibulum quis velit. Vestibulum malesuada aliquet libero viverra cursus. Aliquam erat volutpat. Morbi id dictum quam, ut commodo lorem. In at nisi nec arcu porttitor aliquet vitae at dui.</p>
+						<a href="#" class="primary-btn look-btn">See More</a>
+					</div>
+				</div>
+				<div class="lg:col-span-5 lg:col-start-7">
+					<div class="lookbok-pic">
+						<img src="./assets/lookbok.jpg" alt="Lookbook">
+						<div class="pic-text">fashion</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Logo Section -->
+	<div class="logo-section spad">
+		<div class="swiper" data-slider data-slider-per-view="5" data-slider-loop="true" data-slider-autoplay="3000">
+			<div class="swiper-wrapper">
+				<div class="swiper-slide">
+					<div class="logo-item"><img src="./assets/logo-1.png" alt="Brand 1"></div>
+				</div>
+				<div class="swiper-slide">
+					<div class="logo-item"><img src="./assets/logo-2.png" alt="Brand 2"></div>
+				</div>
+				<div class="swiper-slide">
+					<div class="logo-item"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALIAAAAhCAYAAAB9ePGFAAAACXBIWXMAAAsTAAALEwEAmpwYAAAGBGlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDIgNzkuMTYwOTI0LCAyMDE3LzA3LzEzLTAxOjA2OjM5ICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtbG5zOnN0RXZ0PSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VFdmVudCMiIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIiB4bWxuczpwaG90b3Nob3A9Imh0dHA6Ly9ucy5hZG9iZS5jb20vcGhvdG9zaG9wLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1MDA1QUU5Njc0MEZFNjExQjJERkQ2QjY5RUVDOUY0NCIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDpCMEEzOTc0NUUzRDAxMUU5Qjg1NkM2MTBEQzk1OTEzNSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDo1Y2MwMjA1MC1jOTE5LTUwNGQtYTE0Zi0xOWFmYmY4MzA1MDkiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTkgKFdpbmRvd3MpIiB4bXA6Q3JlYXRlRGF0ZT0iMjAxOS0xMC0wNlQxNzowMzozOCswNjowMCIgeG1wOk1vZGlmeURhdGU9IjIwMTktMTAtMDZUMjA6NDE6MDUrMDY6MDAiIHhtcDpNZXRhZGF0YURhdGU9IjIwMTktMTAtMDZUMjA6NDE6MDUrMDY6MDAiIGRjOmZvcm1hdD0iaW1hZ2UvcG5nIiBwaG90b3Nob3A6Q29sb3JNb2RlPSIzIiBwaG90b3Nob3A6SUNDUHJvZmlsZT0ic1JHQiBJRUM2MTk2Ni0yLjEiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDo2YWRkZjAwNC0yMzZmLTI1NGUtYTExYy0yODI4OWNhYzMxN2QiIHN0UmVmOmRvY3VtZW50SUQ9ImFkb2JlOmRvY2lkOnBob3Rvc2hvcDpjNTFhNGZkYy03OWVhLTMwNDYtOWU4Ny1iZWE2NzYwNjNhNTgiLz4gPHhtcE1NOkhpc3Rvcnk+IDxyZGY6U2VxPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0ic2F2ZWQiIHN0RXZ0Omluc3RhbmNlSUQ9InhtcC5paWQ6NWNjMDIwNTAtYzkxOS01MDRkLWExNGYtMTlhZmJmODMwNTA5IiBzdEV2dDp3aGVuPSIyMDE5LTEwLTA2VDIwOjQxOjA1KzA2OjAwIiBzdEV2dDpzb2Z0d2FyZUFnZW50PSJBZG9iZSBQaG90b3Nob3AgQ0MgMjAxOCAoV2luZG93cykiIHN0RXZ0OmNoYW5nZWQ9Ii8iLz4gPC9yZGY6U2VxPiA8L3htcE1NOkhpc3Rvcnk+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+jeFPHgAABhJJREFUeJztm82LHEUUwH+TmA9BXSaKiMSRnY3Kai4yUYwmFx0VVPCS3YOIEcFZFAQPws5fILvgzdMOQhDEQ1b/AXcV/IhidseLB0HMBD8QP0L2EJWYgOOhqujXNVXd1TM7vRmoHzTb0/O6603Vq1fvveqt1Go1cjgOVIDP8gQjkZ1il+Pa08Ah8fkF4Hnx+RDwzDiVikSK4jLkm4AvgGn9+UHgAX0+DZwBbhi/apFIOC5D/hi4GfgA2Afcpo99+loV+KQsBSOREHZPTU0BPAU0gF+BC8DdwJPAReAY0AeuAC8C7wPvAQeAZ4E7gB9K1jsSSVHRyd4M8BVwI8pQ3wE+Ai4D/wD/ocKJ/cDjwMvAc8Al4ChwrmzFIxFJRVQtpoEPgfuBv4DvULFx38gCG8Asyqi/AU4A50vUNxJxImPk88BDwBsoT2wSvIo+0Ncua5mjRCOOXCNUarXaMeAkcAS4HbgK/A3cRWLAhj7wPcoj70HF1BvAu6hqRiSyI+wi8cpXUQndHn342KuPK/qeCrB7jDpGIrlUrJ29vcBrQBu4xXPPn8Ay8DbKmCORHUfGyNPAl8BbqOrEhr7eJ0n4zgLXa5kzJJsmkciOYgx5BvgauA84BTyBqk5cAH4GftTn96LKb6eAw/qemXJVjkQGMYY8C7wOHAReAl5BJXRvorzzfmBJX3tVyxzU98yWqXAk4sKOkQFuBX4BvgUeBn5ChRZ3ojZNDqOM+I/y1IxEsnG9a/EYsIXa7PgX+A34XZ+f0N89WpaCkUgI1zmuXQIeIdnsOCu+6+nv7hmzXpFIIVyhhc1xlOf+dPzqRCKZNMV5FxUdAO7QwuZzhjPiJknpbs0jsyhkFj0yp4XMaY/MZsBzZFt9sl90almy/QzZvLaKvlAV0iehyDHoA/Uc+SpK36z266i3Io1M0yFjP1PKtwJ1lyzqZ6yJ4yJq3FsQZsg7TVuczzHYcYuoV1BBzdBO4HPr+Dt1Llg7N9IAstoZN3a7eRNjC7XZJeWrlsySuLaujzwd5DOKTs41q01JA1gBFifBkHukjXlFnFdJd0wbsdwE4OrUJvleJgt74GD0iTEMdUe7c7gNQtIhMc4qyogMTeuZCwF62JOpTnj/NizZVdQYL6PswrA+CYYMqnONgdZJDFB6jC7h3tjg8pajLucu7zvq5NguPaqe6zbSK7dIVrwlS0Yak4s53OFMaB/bMfG8breN2oibR02m7qQY8hZpr2zCCdsbD4P0MKMaXJNk0CG97JbplW2DlXqEGPI6aaewRNqg7RDEh0+HJvnxuk2ddN+C8tAdKC9GrpIYiTyK/JgOalaa522K71bJj9Ukdqca45XGludtXMj7Owx6tqKDNywyhOihPJdc0UK9srmnSTqkk9/5sEOIBdL9HuKVpbwZ803SeRFQniE3SGec5iiaBPm8blFvbCcpiwwOcIjHkdj3m1izK66V5ZWlkZiwTHrYED16uPvAdz1Lh1V9n61DXrzedbTVQK0Qm6gKSxMmo2ohWUd1iqTNcN5TdlCTdGnP7vQQ7GXUGLB8zqjxdwgyLpUGLPWwQyAfHQb7NiTBs0Mb07YxaJeMjzbqRTXXiltHOcQ5187eOPAZxjAxaYfBJXwYjFc27cuBLeqN7UExHeyTG1bnEGzjkBN0i8QLtsg3SjMRTJLXJSyEcyXQrkncIqyvzVjJEFW2sVSmIfsUHjWbL1Jus1l2tD+MN7aXyTr+eHichmzHpVX8/duieLkyVNY2ZJ8OpkRor7KShm63p/+ukuREZpLWJy202G5cBf2i3hiKhQx2bXQ7KRq6jGOjpmhSm6WDWdk2c+QmLkYeB9Jwh/HGdvXlAMl/nsujaLIFavBCk+Sq9dx5jx4ynBiHIUsdlj06yH/GyKperaB+V1Wfn9N/zWGYmA2RcWISyHWGq0XbSY1v+ZXLZ6jXMqGCfbiyfbmj2MO/XK9SvBQXir3a+JxCj7BSnJ3IG33lb90C2tGQFfOozDgrVnNhbwNneXM7jNnuUpyrSuDC3szYTj2kDrJC4cLWwTU5uyjvvUC6jCnbOAJ0Q17jjESuJUx1KWXY/wNlwWbUowoIPwAAAABJRU5ErkJggg==" alt="Brand 3"></div>
+				</div>
+				<div class="swiper-slide">
+					<div class="logo-item"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADsAAAAvCAYAAABdYrI+AAAACXBIWXMAAAsTAAALEwEAmpwYAAAGBGlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDIgNzkuMTYwOTI0LCAyMDE3LzA3LzEzLTAxOjA2OjM5ICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtbG5zOnN0RXZ0PSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VFdmVudCMiIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIiB4bWxuczpwaG90b3Nob3A9Imh0dHA6Ly9ucy5hZG9iZS5jb20vcGhvdG9zaG9wLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1MDA1QUU5Njc0MEZFNjExQjJERkQ2QjY5RUVDOUY0NCIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDpCRjlGRTUxNUUzRDAxMUU5OTAyMzkwQTI2RkEzMzMzMiIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDo3ZjYwMGZkZi0wNjY3LTViNGEtYTA2Ny1mM2IxNWFkMTUxMzQiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTkgKFdpbmRvd3MpIiB4bXA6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" alt="Brand 4"></div>
+				</div>
+				<div class="swiper-slide">
+					<div class="logo-item"><img src="./assets/logo-5.png" alt="Brand 5"></div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+    </main>
+
+    <footer class="footer-section spad">
+	<div class="container mx-auto px-4">
+
+		<!-- Newsletter -->
+		<div class="newslatter-form mb-16">
+			<form action="#" novalidate>
+				<input type="email" name="email" placeholder="Your email address" autocomplete="email">
+				<button type="submit">Subscribe to our newsletter</button>
+			</form>
+		</div>
+
+		<!-- Footer widgets -->
+		<div class="footer-widget">
+			<div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+				
+				<div class="single-footer-widget">
+					<h4>
+						About Us
+						
+					</h4>
+					<ul>
+						
+						<li><a href="#">About Us</a></li>
+						
+						<li><a href="#">Community</a></li>
+						
+						<li><a href="#">Jobs</a></li>
+						
+						<li><a href="#">Shipping</a></li>
+						
+						<li><a href="#">Contact Us</a></li>
+						
+					</ul>
+				</div>
+				
+				<div class="single-footer-widget">
+					<h4>
+						Customer Care
+						
+					</h4>
+					<ul>
+						
+						<li><a href="#">Search</a></li>
+						
+						<li><a href="#">Privacy Policy</a></li>
+						
+						<li><a href="#">Lookbook</a></li>
+						
+						<li><a href="#">Shipping &amp; Delivery</a></li>
+						
+						<li><a href="#">Gallery</a></li>
+						
+					</ul>
+				</div>
+				
+				<div class="single-footer-widget">
+					<h4>
+						Our Services
+						
+					</h4>
+					<ul>
+						
+						<li><a href="#">Free Shipping</a></li>
+						
+						<li><a href="#">Free Returns</a></li>
+						
+						<li><a href="#">Our Franchising</a></li>
+						
+						<li><a href="#">Terms &amp; Conditions</a></li>
+						
+						<li><a href="#">Privacy Policy</a></li>
+						
+					</ul>
+				</div>
+				
+				<div class="single-footer-widget">
+					<h4>
+						Information
+						
+					</h4>
+					<ul>
+						
+						<li><a href="#">Payment Methods</a></li>
+						
+						<li><a href="#">Times and Shipping Costs</a></li>
+						
+						<li><a href="#">Product Returns</a></li>
+						
+						<li><a href="#">Shipping Methods</a></li>
+						
+						<li><a href="#">Product Conformity</a></li>
+						
+					</ul>
+				</div>
+				
+			</div>
+		</div>
+
+	</div>
+
+	<!-- Social bar -->
+	<div class="social-links-warp">
+		<div class="container mx-auto px-4">
+			<div class="social-links text-center">
+				
+				<a href="#" class="instagram" aria-label="Instagram">
+					<i class="fa fa-instagram" aria-hidden="true"></i>
+					<span>Instagram</span>
+				</a>
+				
+				<a href="#" class="pinterest" aria-label="Pinterest">
+					<i class="fa fa-pinterest" aria-hidden="true"></i>
+					<span>Pinterest</span>
+				</a>
+				
+				<a href="#" class="facebook" aria-label="Facebook">
+					<i class="fa fa-facebook" aria-hidden="true"></i>
+					<span>Facebook</span>
+				</a>
+				
+				<a href="#" class="twitter" aria-label="Twitter">
+					<i class="fa fa-twitter" aria-hidden="true"></i>
+					<span>Twitter</span>
+				</a>
+				
+				<a href="#" class="youtube" aria-label="YouTube">
+					<i class="fa fa-youtube" aria-hidden="true"></i>
+					<span>YouTube</span>
+				</a>
+				
+				<a href="#" class="tumblr" aria-label="Tumblr">
+					<i class="fa fa-tumblr" aria-hidden="true"></i>
+					<span>Tumblr</span>
+				</a>
+				
+			</div>
+		</div>
+	</div>
+
+	<!-- Copyright -->
+	<div class="container mx-auto px-4 text-center py-6">
+		<p class="text-[#535353] text-sm">&copy; 2026 Seema. All rights reserved.</p>
+	</div>
+</footer>
+
+
+    
+  </body>
+</html>

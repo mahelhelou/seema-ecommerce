@@ -1,0 +1,31 @@
+{# ── button macro ────────────────────────────────────────────────────────── #}
+{#
+  Usage:
+    {% from "macros/button.njk" import btn %}
+    {{ btn("Shop Now", href="./shop.html") }}
+    {{ btn("Add to Cart", variant="outline", attrs='data-add-to-cart data-product-id="1"') }}
+#}
+
+{% macro btn(label, href="", variant="primary", size="md", attrs="", type="button") %}
+  {% set base = "inline-flex items-center justify-center font-medium uppercase tracking-wide transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2" %}
+
+  {% set sizes = {
+    "sm": "px-4 py-2 text-xs",
+    "md": "px-6 py-3 text-sm",
+    "lg": "px-8 py-4 text-base"
+  } %}
+
+  {% set variants = {
+    "primary": "bg-black text-white hover:bg-gray-800 focus-visible:ring-black",
+    "outline": "border border-black text-black hover:bg-black hover:text-white focus-visible:ring-black",
+    "ghost":   "text-black underline-offset-4 hover:underline focus-visible:ring-black"
+  } %}
+
+  {% set cls = base ~ " " ~ (sizes[size] | default(sizes["md"])) ~ " " ~ (variants[variant] | default(variants["primary"])) %}
+
+  {% if href %}
+    <a href="{{ href }}" class="{{ cls }}" {{ attrs | safe }}>{{ label }}</a>
+  {% else %}
+    <button type="{{ type }}" class="{{ cls }}" {{ attrs | safe }}>{{ label }}</button>
+  {% endif %}
+{% endmacro %}

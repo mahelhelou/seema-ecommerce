@@ -1,0 +1,121 @@
+{
+  "_app_2026_05_25_13_4913.js": {
+    "file": "assets/app_2026_05_25_13_4913.js",
+    "name": "app",
+    "css": [
+      "assets/main_2026_05_25_13_49.css"
+    ]
+  },
+  "_main_2026_05_25_13_49.css": {
+    "file": "assets/main_2026_05_25_13_49.css",
+    "src": "_main_2026_05_25_13_49.css"
+  },
+  "assets/images/add.jpg": {
+    "file": "assets/add.jpg",
+    "src": "assets/images/add.jpg"
+  },
+  "assets/images/f-box-1.jpg": {
+    "file": "assets/f-box-1.jpg",
+    "src": "assets/images/f-box-1.jpg"
+  },
+  "assets/images/f-box-2.jpg": {
+    "file": "assets/f-box-2.jpg",
+    "src": "assets/images/f-box-2.jpg"
+  },
+  "assets/images/f-box-3.jpg": {
+    "file": "assets/f-box-3.jpg",
+    "src": "assets/images/f-box-3.jpg"
+  },
+  "assets/images/logos/logo-1.png": {
+    "file": "assets/logo-1.png",
+    "src": "assets/images/logos/logo-1.png"
+  },
+  "assets/images/logos/logo-2.png": {
+    "file": "assets/logo-2.png",
+    "src": "assets/images/logos/logo-2.png"
+  },
+  "assets/images/logos/logo-5.png": {
+    "file": "assets/logo-5.png",
+    "src": "assets/images/logos/logo-5.png"
+  },
+  "assets/images/lookbok.jpg": {
+    "file": "assets/lookbok.jpg",
+    "src": "assets/images/lookbok.jpg"
+  },
+  "assets/images/product/product-1.jpg": {
+    "file": "assets/product-1.jpg",
+    "src": "assets/images/product/product-1.jpg"
+  },
+  "assets/images/products/img-1.jpg": {
+    "file": "assets/img-1.jpg",
+    "src": "assets/images/products/img-1.jpg"
+  },
+  "assets/images/products/img-10.jpg": {
+    "file": "assets/img-10.jpg",
+    "src": "assets/images/products/img-10.jpg"
+  },
+  "assets/images/products/img-11.jpg": {
+    "file": "assets/img-11.jpg",
+    "src": "assets/images/products/img-11.jpg"
+  },
+  "assets/images/products/img-12.jpg": {
+    "file": "assets/img-12.jpg",
+    "src": "assets/images/products/img-12.jpg"
+  },
+  "assets/images/products/img-13.jpg": {
+    "file": "assets/img-13.jpg",
+    "src": "assets/images/products/img-13.jpg"
+  },
+  "assets/images/products/img-14.jpg": {
+    "file": "assets/img-14.jpg",
+    "src": "assets/images/products/img-14.jpg"
+  },
+  "assets/images/products/img-15.jpg": {
+    "file": "assets/img-15.jpg",
+    "src": "assets/images/products/img-15.jpg"
+  },
+  "assets/images/products/img-2.jpg": {
+    "file": "assets/img-2.jpg",
+    "src": "assets/images/products/img-2.jpg"
+  },
+  "assets/images/products/img-3.jpg": {
+    "file": "assets/img-3.jpg",
+    "src": "assets/images/products/img-3.jpg"
+  },
+  "assets/images/products/img-4.jpg": {
+    "file": "assets/img-4.jpg",
+    "src": "assets/images/products/img-4.jpg"
+  },
+  "assets/images/products/img-5.jpg": {
+    "file": "assets/img-5.jpg",
+    "src": "assets/images/products/img-5.jpg"
+  },
+  "assets/images/products/img-6.jpg": {
+    "file": "assets/img-6.jpg",
+    "src": "assets/images/products/img-6.jpg"
+  },
+  "assets/images/products/img-7.jpg": {
+    "file": "assets/img-7.jpg",
+    "src": "assets/images/products/img-7.jpg"
+  },
+  "assets/images/products/img-8.jpg": {
+    "file": "assets/img-8.jpg",
+    "src": "assets/images/products/img-8.jpg"
+  },
+  "assets/images/products/img-9.jpg": {
+    "file": "assets/img-9.jpg",
+    "src": "assets/images/products/img-9.jpg"
+  },
+  "assets/images/slider-1.jpg": {
+    "file": "assets/slider-1.jpg",
+    "src": "assets/images/slider-1.jpg"
+  },
+  "assets/images/slider-2.jpg": {
+    "file": "assets/slider-2.jpg",
+    "src": "assets/images/slider-2.jpg"
+  },
+  "assets/images/slider-3.jpg": {
+    "file": "assets/slider-3.jpg",
+    "src": "assets/images/slider-3.jpg"
+  }
+}
